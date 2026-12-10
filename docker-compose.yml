@@ -1,0 +1,32 @@
+# Runs the platform (backend + frontend). The OpenTelemetry Demo is started
+# separately with env/start-demo.* (it has its own compose files).
+#
+#   docker compose up --build        ->  http://localhost:3000
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      RCA_ENVIRONMENT: production
+      # Reach the demo's Prometheus and Jaeger published on the host.
+      RCA_PROMETHEUS_URL: http://host.docker.internal:9090
+      RCA_JAEGER_URL: http://host.docker.internal:16686
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./data:/app/data
+      - ./runs:/app/runs
+    ports:
+      - "127.0.0.1:8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:3000:80"
+    restart: unless-stopped

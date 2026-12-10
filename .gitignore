@@ -1,0 +1,47 @@
+# ---- Project data (large; shared through the team drive, never committed) ----
+runs/*
+!runs/.gitkeep
+!runs/README.md
+data/*
+!data/README.md
+!data/samples/
+
+# ---- OpenTelemetry Demo (each member adds it locally under env/) ----
+# Remove this line only if the team decides to commit the demo source.
+env/opentelemetry-demo/
+
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Python (backend) ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.ipynb_checkpoints/
+*.db
+*.sqlite3
+backend/artifacts/
+*.pkl
+*.joblib
+
+# ---- Node (frontend) ----
+node_modules/
+frontend/dist/
+npm-debug.log*
+*.local
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+{
+  "_comment": "Services of the OpenTelemetry Demo (v3.1.0) that can be a root cause. 'calls' was derived from compose depends_on and the service source code; verify against the Jaeger service map in Week 2.",
+  "services": [
+    {"name": "frontend-proxy", "kind": "gateway", "language": "Envoy", "description": "Public entry point; routes to frontend and image-provider", "calls": ["frontend", "image-provider"]},
+    {"name": "frontend", "kind": "application", "language": "TypeScript (Next.js)", "description": "Web store UI and API", "calls": ["ad", "cart", "checkout", "currency", "product-catalog", "recommendation", "shipping"]},
+    {"name": "ad", "kind": "application", "language": "Java", "description": "Serves contextual ads", "calls": []},
+    {"name": "cart", "kind": "application", "language": ".NET", "description": "Shopping cart", "calls": ["valkey-cart"]},
+    {"name": "checkout", "kind": "application", "language": "Go", "description": "Places orders", "calls": ["cart", "currency", "email", "kafka", "payment", "product-catalog", "shipping"]},
+    {"name": "currency", "kind": "application", "language": "C++", "description": "Currency conversion", "calls": []},
+    {"name": "email", "kind": "application", "language": "Ruby", "description": "Order confirmation emails", "calls": []},
+    {"name": "image-provider", "kind": "application", "language": "nginx", "description": "Static product images", "calls": []},
+    {"name": "payment", "kind": "application", "language": "Node.js", "description": "Charges credit cards", "calls": []},
+    {"name": "product-catalog", "kind": "application", "language": "Go", "description": "Product list and search", "calls": ["astronomy-db"]},
+    {"name": "quote", "kind": "application", "language": "PHP", "description": "Shipping cost quotes", "calls": []},
+    {"name": "recommendation", "kind": "application", "language": "Java", "description": "Product recommendations", "calls": ["product-catalog"]},
+    {"name": "shipping", "kind": "application", "language": "Rust", "description": "Shipping quotes and tracking", "calls": ["quote"]},
+    {"name": "accounting", "kind": "application", "language": ".NET", "description": "Consumes orders from Kafka", "calls": ["kafka"]},
+    {"name": "fraud-detection", "kind": "application", "language": "Kotlin", "description": "Consumes orders from Kafka", "calls": ["kafka"]},
+    {"name": "kafka", "kind": "messaging", "language": null, "description": "Order message broker", "calls": []},
+    {"name": "valkey-cart", "kind": "datastore", "language": null, "description": "Cart storage (Valkey)", "calls": []},
+    {"name": "astronomy-db", "kind": "datastore", "language": null, "description": "Product database (PostgreSQL)", "calls": []}
+  ]
+}

@@ -1,0 +1,32 @@
+.filters {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-4);
+}
+.form {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+.formActions {
+  display: flex;
+  gap: var(--space-2);
+  align-self: flex-end;
+}
+.form > :last-child:not(.formActions) {
+  flex-basis: 100%;
+}
+.details {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+}
+.details dt {
+  color: var(--color-text-muted);
+}
+.details dd {
+  margin: 0;
+}

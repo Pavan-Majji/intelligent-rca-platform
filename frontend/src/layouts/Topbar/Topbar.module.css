@@ -1,0 +1,22 @@
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  height: var(--topbar-height);
+  padding: 0 var(--space-4);
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+.spacer {
+  flex: 1;
+}
+.menu {
+  display: none;
+}
+@media (max-width: 900px) {
+  .menu {
+    display: inline-flex;
+  }
+}

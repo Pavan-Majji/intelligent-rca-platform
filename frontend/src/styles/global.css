@@ -1,0 +1,143 @@
+/* Design tokens + reset. Component styles live next to each component (*.module.css). */
+:root {
+  color-scheme: light dark;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --sidebar-width: 236px;
+  --topbar-height: 56px;
+
+  --color-bg: #f5f6fa;
+  --color-surface: #ffffff;
+  --color-surface-2: #f0f2f8;
+  --color-border: #dfe3ee;
+  --color-text: #1b2033;
+  --color-text-muted: #5b6480;
+  --color-primary: #3b5bdb;
+  --color-primary-hover: #2f49b8;
+  --color-primary-contrast: #ffffff;
+  --color-success: #1a7f4b;
+  --color-success-bg: #e3f6ec;
+  --color-warning: #9a6200;
+  --color-warning-bg: #fff3d6;
+  --color-danger: #b42318;
+  --color-danger-bg: #fde8e6;
+  --color-info: #1d5fb8;
+  --color-info-bg: #e2eefc;
+  --color-neutral-bg: #eceff6;
+  --shadow-sm: 0 1px 2px rgb(20 28 60 / 8%);
+  --focus-ring: 0 0 0 3px rgb(59 91 219 / 35%);
+}
+
+/* Dark palette: used when the user picks "dark", or "system" on a dark OS. */
+:root[data-theme="dark"] {
+  --color-bg: #12151f;
+  --color-surface: #1a1f2e;
+  --color-surface-2: #232a3d;
+  --color-border: #2f3752;
+  --color-text: #e8ebf5;
+  --color-text-muted: #9aa3c0;
+  --color-primary: #7c97ff;
+  --color-primary-hover: #99afff;
+  --color-primary-contrast: #101426;
+  --color-success: #5fd39a;
+  --color-success-bg: #14342a;
+  --color-warning: #f2c05c;
+  --color-warning-bg: #3a2e12;
+  --color-danger: #ff8a80;
+  --color-danger-bg: #3d1c1a;
+  --color-info: #8fbcff;
+  --color-info-bg: #172a47;
+  --color-neutral-bg: #2a3148;
+  --shadow-sm: none;
+  --focus-ring: 0 0 0 3px rgb(124 151 255 / 40%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    --color-bg: #12151f;
+    --color-surface: #1a1f2e;
+    --color-surface-2: #232a3d;
+    --color-border: #2f3752;
+    --color-text: #e8ebf5;
+    --color-text-muted: #9aa3c0;
+    --color-primary: #7c97ff;
+    --color-primary-hover: #99afff;
+    --color-primary-contrast: #101426;
+    --color-success: #5fd39a;
+    --color-success-bg: #14342a;
+    --color-warning: #f2c05c;
+    --color-warning-bg: #3a2e12;
+    --color-danger: #ff8a80;
+    --color-danger-bg: #3d1c1a;
+    --color-info: #8fbcff;
+    --color-info-bg: #172a47;
+    --color-neutral-bg: #2a3148;
+    --shadow-sm: none;
+    --focus-ring: 0 0 0 3px rgb(124 151 255 / 40%);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.25;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}

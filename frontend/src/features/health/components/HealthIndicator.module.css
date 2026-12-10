@@ -1,0 +1,23 @@
+.indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--color-text-muted);
+}
+.ready {
+  background: var(--color-success);
+}
+.degraded {
+  background: var(--color-warning);
+}
+.unavailable,
+.offline {
+  background: var(--color-danger);
+}

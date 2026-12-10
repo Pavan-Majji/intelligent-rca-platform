@@ -1,0 +1,12 @@
+"""Limits and formats that are part of the project contracts (docs/contracts.md)."""
+
+RUN_ID_PREFIX = "R"
+RUN_ID_DIGITS = 4
+RUN_ID_PATTERN = r"^R\d{4,}$"
+
+MIN_FAULT_DURATION_SECONDS = 30
+MAX_FAULT_DURATION_SECONDS = 3600
+DEFAULT_FAULT_DURATION_SECONDS = 300
+
+DEFAULT_PAGE_SIZE = 20
+MAX_PAGE_SIZE = 100
