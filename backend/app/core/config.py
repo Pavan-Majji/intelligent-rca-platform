@@ -44,8 +44,13 @@ class Settings(BaseSettings):
     runs_dir: Path = REPO_ROOT / "runs"
 
     # --- target system (OpenTelemetry Demo) ---
+    # Envoy (frontend-proxy) is the single entry point: shop and /jaeger/ui, /grafana/,
+    # /loadgen/, /feature/ (their own container ports are not fixed on the host).
+    demo_base_url: str = "http://localhost:8080"
     prometheus_url: str = "http://localhost:9090"
-    jaeger_url: str = "http://localhost:16686"
+    jaeger_url: str = "http://localhost:8080/jaeger/ui"  # via Envoy; Jaeger has no fixed host port
+    # OpenSearch (logs) has no fixed host port: find it with `docker compose port opensearch 9200`.
+    opensearch_url: str | None = None
     dependency_timeout_seconds: float = 2.0
 
 

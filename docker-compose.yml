@@ -11,7 +11,7 @@ services:
       RCA_ENVIRONMENT: production
       # Reach the demo's Prometheus and Jaeger published on the host.
       RCA_PROMETHEUS_URL: http://host.docker.internal:9090
-      RCA_JAEGER_URL: http://host.docker.internal:16686
+      RCA_JAEGER_URL: http://host.docker.internal:8080/jaeger/ui
     extra_hosts:
       - "host.docker.internal:host-gateway"
     volumes:

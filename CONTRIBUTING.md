@@ -1,5 +1,7 @@
 # Contributing (team working method)
 
+Coding rules, folder rules and data-integrity rules are in [`docs/team-prompt.md`](docs/team-prompt.md). Read it first; use it as the review checklist and as the prompt for AI assistants.
+
 ## Branches
 - `main` always works and passes CI. Do not push broken code to it.
 - One short-lived branch per task: `<name>/<topic>`, for example `teja/fault-scripts`, `manideep/exporters`, `ananya/metrics`, `pavan/runner`.

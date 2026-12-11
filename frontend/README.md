@@ -13,17 +13,17 @@ npm run build          # production build in dist/
 
 ## Folder rules
 
-| Folder                 | What goes there                                                                                               |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------- |
-| `src/app/`             | Root component, route table (`AppRoutes.jsx`), global providers                                               |
-| `src/config/`          | `env.js` (environment variables) and `routes.js` (URLs and menu entries)                                      |
-| `src/layouts/`         | Page frame: `MainLayout`, `Sidebar`, `Topbar`                                                                 |
-| `src/components/`      | Shared UI. One folder per component with its `.module.css`; export from `index.js`                            |
+| Folder | What goes there |
+|---|---|
+| `src/app/` | Root component, route table (`AppRoutes.jsx`), global providers |
+| `src/config/` | `env.js` (environment variables) and `routes.js` (URLs and menu entries) |
+| `src/layouts/` | Page frame: `MainLayout`, `Sidebar`, `Topbar` |
+| `src/components/` | Shared UI. One folder per component with its `.module.css`; export from `index.js` |
 | `src/features/<name>/` | One module: `pages/`, `components/`, `hooks/` (dashboard, experiments, incidents, services, settings, health) |
-| `src/hooks/`           | Reusable effects: `useAsync`, `useInterval`, `useLocalStorage`, `useDebouncedValue`, ...                      |
-| `src/services/api/`    | `ApiClient` + one file per backend module. The only place that calls `fetch`                                  |
-| `src/utils/`           | Pure helpers (formatting, class names)                                                                        |
-| `src/styles/`          | Design tokens and theme variables (light, dark, system)                                                       |
+| `src/hooks/` | Reusable effects: `useAsync`, `useInterval`, `useLocalStorage`, `useDebouncedValue`, ... |
+| `src/services/api/` | `ApiClient` + one file per backend module. The only place that calls `fetch` |
+| `src/utils/` | Pure helpers (formatting, class names) |
+| `src/styles/` | Design tokens and theme variables (light, dark, system) |
 
 Use the `@/` alias for imports from `src/` (for example `import { Button } from "@/components"`).
 

@@ -5,7 +5,8 @@ if (-not (Test-Path (Join-Path $demo "compose.yaml"))) {
 }
 Push-Location $demo
 try {
-    docker compose -f compose.yaml -f compose.full.yaml -f compose.observability.yaml down --remove-orphans
+    # Add --volumes to also delete stored data (clean reset, like "make stop").
+    docker compose --env-file .env --env-file .env.override -f compose.yaml -f compose.full.yaml -f compose.observability.yaml down --remove-orphans
 } finally {
     Pop-Location
 }
