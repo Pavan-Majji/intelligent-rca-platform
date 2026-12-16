@@ -4,6 +4,8 @@
 
 
 
+\---
+
 
 
 \# 1. Base Paper (MHP-RCA) vs Proposed Solution
@@ -24,7 +26,7 @@
 
 \* Builds a causal graph to represent how failures spread.
 
-\* Uses Personalized PageRank on the causal graph to rank the possible root causes.
+\* Uses Personalized PageRank on the causal graph to rank the possible root cause.
 
 \* Evaluates the method on four microservice benchmarks (Bookinfo, Online-Boutique, Sock-Shop, Train Ticket) with 120 injected faults of five types (pod restart, abnormal pod scaling, latency delay, CPU hog, memory leak).
 
@@ -164,7 +166,7 @@ The base paper uses an unsupervised causal-analysis approach (Hawkes process, Gr
 
 
 
-Existing microservice root cause analysis work already combines several telemetry sources: Eadro, Nezha and DiagFusion fuse metrics, logs and traces; MULAN fuses metrics and logs; MHP-RCA infers causal graphs from metrics and audit logs. Supervised and explainable ranking also exists: Eadro learns from annotated data, and XTreeAD combines XGBoost, SHAP and the service-call graph on metrics. Work on software changes, such as SCWarn, focuses on detecting whether a change is bad, not on ranking which service is the root cause among services that all show symptoms.
+Existing microservice root cause analysis work already combines several telemetry sources : Eadro, Nezha and DiagFusion fuse metrics, logs and traces; MULAN fuses metrics and logs; MHP-RCA infers causal graphs from metrics and audit logs. Supervised and explainable ranking also exists: Eadro learns from annotated data, and XTreeAD combines XGBoost, SHAP and the service-call graph on metrics. Work on software changes, such as SCWarn, focuses on detecting whether a change is bad, not on ranking which service is the root cause among services that all show symptoms.
 
 
 
@@ -208,5 +210,33 @@ The contribution of this project is narrower: \*\*a controlled, reproducible stu
 
 
 
-\[8] L. Wu, J. Tordsson, E. Elmroth and O. Kao, "MicroRCA: Root Cause Localization of Performance Issues in Microservice
+\[8] L. Wu, J. Tordsson, E. Elmroth and O. Kao, "MicroRCA: Root Cause Localization of Performance Issues in Microservices," in IEEE/IFIP NOMS, 2020, pp. 1-9. doi:10.1109/NOMS47738.2020.9110353
+
+
+
+\[9] N. Fu, G. Cheng, Y. Teng, G. Dai, S. Yu and Z. Chen, "Intelligent Root Cause Localization in MicroService Systems: A Survey and New Perspectives," ACM Computing Surveys, vol. 57, no. 12, art. 325, 2025. doi:10.1145/3736755
+
+
+
+\[10] Liatsas et al., "XTreeAD: Explainable Boosting Trees for Anomaly Detection in Cloud-native Services," NFV workshop paper, Zenodo, 21 Oct 2025. https://zenodo.org/records/17404492
+
+
+
+\[11] N. Zhao, J. Chen, Z. Yu, H. Wang, J. Li, B. Qiu, H. Xu, W. Zhang, K. Sui and D. Pei, "Identifying Bad Software Changes via Multimodal Anomaly Detection for Online Service Systems," in Proc. ACM ESEC/FSE, 2021, pp. 527-539. doi:10.1145/3468264.3468543
+
+
+
+\[12] R. Xin, P. Chen and Z. Zhao, "CausalRCA: Causal inference based precise fine-grained root cause localization for microservice applications," Journal of Systems and Software, vol. 203, art. 111724, 2023. doi:10.1016/j.jss.2023.111724
+
+
+
+\[13] A. Ikram, S. Chakraborty, S. Mitra, S. K. Saini, S. Bagchi and M. Kocaoglu, "Root Cause Analysis of Failures in Microservices through Causal Discovery," in NeurIPS, 2022.
+
+
+
+\[14] J. Soldani, S. Forti, L. Roveroni and A. Brogi, "Explaining Microservices' Cascading Failures From Their Logs," Software: Practice and Experience, 2024. doi:10.1002/spe.3400
+
+
+
+\[15] F. Fu, H. Ding, Y. Qin, J. Yu and D. Xu, "Leveraging multi-agent framework for root cause analysis," Complex \& Intelligent Systems, vol. 12, art. 4, 2026. doi:10.1007/s40747-025-02096-0
 
