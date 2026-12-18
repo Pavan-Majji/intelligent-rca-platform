@@ -139,9 +139,7 @@ class ExperimentRunner:
             fault_win = self.fault_fn(fault_type, target_service, duration_sec)
             window_end = fault_win.end
 
-            with httpx.Client(
-                timeout=EXPORT_TIMEOUT_SECONDS, transport=self.transport
-            ) as client:
+            with httpx.Client(timeout=EXPORT_TIMEOUT_SECONDS, transport=self.transport) as client:
                 exporters = build_exporters(self.settings, client)
                 counts = run_exporters(exporters, window_start, window_end, folder.root)
 

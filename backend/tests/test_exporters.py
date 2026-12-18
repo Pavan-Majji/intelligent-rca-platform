@@ -124,7 +124,9 @@ def test_metrics_prometheus_error_status_raises(tmp_path: Path) -> None:
 
 def jaeger_handler(traces_by_service: dict[str, list[dict]]):
     def handler(request: httpx.Request) -> httpx.Response:
-        if request.url.path.endswith("/api/services") or request.url.path.endswith("/api/v3/services"):
+        if request.url.path.endswith("/api/services") or request.url.path.endswith(
+            "/api/v3/services"
+        ):
             return httpx.Response(200, json={"data": list(traces_by_service)})
         svc = request.url.params.get("query.service_name") or request.url.params["service"]
         return httpx.Response(200, json={"data": traces_by_service[svc]})
