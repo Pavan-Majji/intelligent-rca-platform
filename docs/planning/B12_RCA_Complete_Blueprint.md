@@ -22,7 +22,7 @@ subtitle: "Batch B-12 | B.Tech Major Project 2026-27 | Complete Project Blueprin
 | Main research question | Does software-change evidence improve root-cause ranking? |
 | Evaluation | Top-1, Top-3, MRR, ablation, multi-dimensional evaluation |
 | Backend | Python + FastAPI + Uvicorn |
-| Database | MySQL (or SQLite if guide agrees) |
+| Database | PostgreSQL (or MySQL / SQLite if guide agrees) |
 | Frontend | React (Vite) |
 | Cost | All tools are free and open source |
 
