@@ -5,9 +5,6 @@ decorating it with ``@default_registry.register`` and importing its module
 below so that it is registered when the CLI starts.
 """
 
-from app.faults.base import FaultInjector, FaultWindow
-from app.faults.registry import FaultRegistry, default_registry
-
 # Import injector modules so every FaultType is registered when the CLI starts.
 from app.faults import (  # noqa: F401
     api_timeout,
@@ -17,5 +14,7 @@ from app.faults import (  # noqa: F401
     network_delay,
     service_crash,
 )
+from app.faults.base import FaultInjector, FaultWindow
+from app.faults.registry import FaultRegistry, default_registry
 
 __all__ = ["FaultInjector", "FaultRegistry", "FaultWindow", "default_registry"]
