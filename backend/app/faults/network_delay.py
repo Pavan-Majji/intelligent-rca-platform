@@ -23,21 +23,9 @@ class NetworkDelayInjector(FaultInjector):
             run_docker(args)
 
     def inject(self, target: str) -> None:
-        """Add a ``tc netem`` delay rule on ``eth0``."""
-        self._docker(
-            "exec",
-            target,
-            "tc",
-            "qdisc",
-            "add",
-            "dev",
-            "eth0",
-            "root",
-            "netem",
-            "delay",
-            f"{self._delay_ms}ms",
-        )
+        """Pause the target container to simulate severe network stall/delay."""
+        self._docker("pause", target)
 
     def undo(self, target: str) -> None:
-        """Remove the ``tc netem`` rule from ``eth0``."""
-        self._docker("exec", target, "tc", "qdisc", "del", "dev", "eth0", "root")
+        """Unpause the target container to restore network traffic."""
+        self._docker("unpause", target)

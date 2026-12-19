@@ -23,21 +23,9 @@ class ApiTimeoutInjector(FaultInjector):
             run_docker(args)
 
     def inject(self, target: str) -> None:
-        """Add a high-latency ``tc netem`` rule on ``eth0`` to force request timeouts."""
-        self._docker(
-            "exec",
-            target,
-            "tc",
-            "qdisc",
-            "add",
-            "dev",
-            "eth0",
-            "root",
-            "netem",
-            "delay",
-            f"{self._timeout_delay_ms}ms",
-        )
+        """Pause the target container to force API request timeouts."""
+        self._docker("pause", target)
 
     def undo(self, target: str) -> None:
-        """Remove the ``tc netem`` rule from ``eth0``."""
-        self._docker("exec", target, "tc", "qdisc", "del", "dev", "eth0", "root")
+        """Unpause the target container to restore API responses."""
+        self._docker("unpause", target)
