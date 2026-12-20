@@ -58,6 +58,9 @@ LOG_SERVICE_FIELDS: tuple[str, ...] = (
     "service.name",
     "serviceName",
 )
+# Candidate paths of the message and severity inside a log document (verify with --discover).
+LOG_MESSAGE_FIELDS: tuple[str, ...] = ("body", "message", "Body", "log")
+LOG_LEVEL_FIELDS: tuple[str, ...] = ("severity.text", "severityText", "level", "severity")
 
 
 def catalogue_service_names() -> list[str]:

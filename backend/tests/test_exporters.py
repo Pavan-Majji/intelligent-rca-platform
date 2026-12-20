@@ -154,6 +154,30 @@ def test_traces_are_deduplicated_and_use_microseconds(tmp_path: Path) -> None:
     assert trace_call.url.params["query.start_time_min"] == "2026-12-23T10:20:00Z"
 
 
+def otlp_group(service: str, trace_id: str, span_id: str) -> dict:
+    """One Jaeger v3 entry: the spans of one service inside one trace."""
+    return {
+        "resource": {"attributes": [{"key": "service.name", "value": {"stringValue": service}}]},
+        "scopeSpans": [{"spans": [{"traceId": trace_id, "spanId": span_id, "name": "op"}]}],
+    }
+
+
+def test_v3_trace_across_two_services_keeps_every_span(tmp_path: Path) -> None:
+    frontend, cart = otlp_group("frontend", "aa", "1"), otlp_group("cart", "aa", "2")
+    # Both service queries return the same complete trace (two entries each time).
+    handler = jaeger_handler({"cart": [frontend, cart], "frontend": [frontend, cart]})
+    assert JaegerTracesExporter(client_for(handler), JAEGER).export(START, END, tmp_path) == 1
+    saved = json.loads((tmp_path / "traces.json").read_text(encoding="utf-8"))
+    span_ids = sorted(
+        span["spanId"]
+        for entry in saved["traces"]
+        for scope in entry["scopeSpans"]
+        for span in scope["spans"]
+    )
+    assert span_ids == ["1", "2"]  # no span lost, no span repeated
+    assert saved["trace_count"] == 1
+
+
 def test_traces_report_truncated_services(tmp_path: Path) -> None:
     handler = jaeger_handler({"cart": [{"traceID": "t1"}, {"traceID": "t2"}]})
     exporter = JaegerTracesExporter(client_for(handler), JAEGER, limit=2)

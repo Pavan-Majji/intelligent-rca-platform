@@ -1,5 +1,6 @@
 """Jaeger traces exporter: writes ``traces.json`` (one deduplicated file per run)."""
 
+import hashlib
 import json
 import logging
 from datetime import datetime
@@ -14,6 +15,31 @@ from app.telemetry.base import ExportError, TelemetryExporter
 logger = logging.getLogger(__name__)
 
 TRACES_FILE = "traces.json"  # must equal RunFolder.TRACES (checked by a test)
+
+
+def _entry_key(entry: dict) -> str:
+    """Identity of one saved entry, used to drop exact repeats across service queries.
+
+    A Jaeger v1 trace is one entry per trace ID. In the v3 (OTLP) shape one trace has several
+    entries (one per service), so keying by trace ID would silently drop spans; those entries
+    are identified by their content instead.
+    """
+    if entry.get("traceID"):
+        return f"id:{entry['traceID']}"
+    canonical = json.dumps(entry, sort_keys=True)
+    return "content:" + hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+
+
+def _trace_ids(entry: dict) -> set[str]:
+    """Trace IDs found in one entry (v1 ``traceID`` or OTLP span ``traceId`` values)."""
+    if entry.get("traceID"):
+        return {entry["traceID"]}
+    return {
+        span["traceId"]
+        for scope in entry.get("scopeSpans") or []
+        for span in scope.get("spans") or []
+        if span.get("traceId")
+    }
 
 
 class JaegerTracesExporter(TelemetryExporter):
@@ -36,31 +62,30 @@ class JaegerTracesExporter(TelemetryExporter):
         require_utc_window(start, end)
         window = window_label(start, end)
         services = self._services(window)
-        traces: dict[str, dict] = {}
+        entries: dict[str, dict] = {}
+        trace_ids: set[str] = set()
         self.truncated_services = []
         for service in services:
             found = self._traces_of(service, start, end, window)
             if len(found) >= self._limit:
                 logger.warning("Service %s hit the trace limit (%d)", service, self._limit)
                 self.truncated_services.append(service)
-            for trace in found:
-                tid = trace.get("traceID")
-                if not tid:
-                    spans = (trace.get("scopeSpans") or [{}])[0].get("spans") or []
-                    tid = spans[0].get("traceId", str(len(traces))) if spans else str(len(traces))
-                traces[tid] = trace
-        if not traces:
+            for entry in found:
+                entries.setdefault(_entry_key(entry), entry)
+                trace_ids |= _trace_ids(entry)
+        if not entries:
             raise ExportError(f"Jaeger returned 0 traces for window {window}.")
+        trace_count = len(trace_ids) or len(entries)  # unknown shape: count entries
         document = {
             "window_start": to_utc_iso(start),
             "window_end": to_utc_iso(end),
             "services": services,
-            "trace_count": len(traces),
-            "traces": list(traces.values()),
+            "trace_count": trace_count,
+            "traces": list(entries.values()),
         }
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / TRACES_FILE).write_text(json.dumps(document), encoding="utf-8")
-        return len(traces)
+        return trace_count
 
     def _services(self, window: str) -> list[str]:
         payload = request_json(

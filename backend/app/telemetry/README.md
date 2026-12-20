@@ -8,6 +8,8 @@ Exporters (Manideep) and the connection check.
 * `logs_exporter.py`: `OpenSearchLogsExporter` (`logs/<service>.jsonl`) and `DockerLogsExporter` (`logs/<service>.log`)
 * `factory.py`: `build_exporters(settings, client)` returns the three exporters for the runner
 * `queries.py`: every PromQL string and demo attribute name (one place to fix a rename)
+* `run_loader.py`: `load_run(run_dir)` reads one run folder into pandas tables (`metrics`, `spans`, `logs`, `changes`) plus `meta` and `label`
+* `audit_runs.py`: checks run folders (pilot runs) and re-exports failed files (`--repair`)
 * `sample_export.py`: hand-run export of one window to `data/samples/` (also `--discover`)
 * `doctor.py`: checks that the OpenTelemetry Demo is reachable and producing data
 
@@ -51,3 +53,36 @@ cd backend
 python -m app.telemetry.sample_export --discover     # list the real names first
 python -m app.telemetry.sample_export --minutes 10   # export the last 10 minutes
 ```
+
+## Loading a run into pandas
+
+```python
+from pathlib import Path
+from app.telemetry.run_loader import list_run_ids, load_run
+
+for run_id in list_run_ids(Path("runs")):
+    run = load_run(Path("runs") / run_id)
+    run.metrics   # time, service, metric, value
+    run.spans     # trace_id, span_id, parent_span_id, service, operation, start_time, duration_ms, is_error
+    run.logs      # time, service, level, message, source
+    run.changes   # time, service, change_type, old_version, new_version
+    run.meta      # RunMeta (window, fault type, target)
+    run.label     # ground truth: never use it as a feature
+```
+
+* All times are timezone-aware UTC. `load_run` raises `RunLoadError` naming the file that is wrong.
+* `spans` merges Jaeger v1 and v3 (OTLP) shapes and drops duplicate `(trace_id, span_id)` rows.
+* Log levels come from the severity field when there is one, otherwise from the first level word in the message (`UNKNOWN` if none).
+* The message, severity and service fields of OpenSearch documents are candidates in `queries.py` (verify with `--discover`).
+
+## Checking run folders (pilot runs)
+
+```bash
+cd backend
+python -m app.telemetry.audit_runs --expected 20            # report only
+python -m app.telemetry.audit_runs --expected 20 --repair   # re-export failed files
+```
+
+* `FAIL` = the run cannot be loaded or a file is missing/empty; `WARN` = it loads but looks suspicious (partial traces, lost parent spans, no change events). Exit code 0 only if every expected run is OK.
+* `--repair` re-runs the exporters for the window in `meta.json`, only for files that failed. Files that passed are never touched. `meta.json`, `changes.csv` and `label.json` are reported, not repaired; a run without a valid `meta.json` must be re-run.
+* Prometheus keeps 7 days of metrics, but Jaeger keeps traces in memory only, so traces can only be repaired while Jaeger has not restarted.
