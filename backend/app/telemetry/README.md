@@ -62,12 +62,12 @@ from app.telemetry.run_loader import list_run_ids, load_run
 
 for run_id in list_run_ids(Path("runs")):
     run = load_run(Path("runs") / run_id)
-    run.metrics   # time, service, metric, value
-    run.spans     # trace_id, span_id, parent_span_id, service, operation, start_time, duration_ms, is_error
-    run.logs      # time, service, level, message, source
-    run.changes   # time, service, change_type, old_version, new_version
-    run.meta      # RunMeta (window, fault type, target)
-    run.label     # ground truth: never use it as a feature
+    run.metrics  # time, service, metric, value
+    run.spans  # trace_id, span_id, parent_span_id, service, operation, start_time, duration_ms, is_error
+    run.logs  # time, service, level, message, source
+    run.changes  # time, service, change_type, old_version, new_version
+    run.meta  # RunMeta (window, fault type, target)
+    run.label  # ground truth: never use it as a feature
 ```
 
 * All times are timezone-aware UTC. `load_run` raises `RunLoadError` naming the file that is wrong.

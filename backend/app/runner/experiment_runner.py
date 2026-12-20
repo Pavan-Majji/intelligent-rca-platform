@@ -22,6 +22,7 @@ import httpx
 
 from app.core.config import REPO_ROOT, Settings, get_settings
 from app.domain.enums import FaultType
+from app.faults.changes import ChangeEvent, ChangeLogger
 from app.runner.run_folder import RunFolder, RunMeta
 from app.telemetry.base import run_exporters
 from app.telemetry.factory import EXPORT_TIMEOUT_SECONDS, build_exporters
@@ -138,6 +139,40 @@ class ExperimentRunner:
         try:
             fault_win = self.fault_fn(fault_type, target_service, duration_sec)
             window_end = fault_win.end
+
+            change_logger = ChangeLogger(folder.root)
+            if fault_type in (FaultType.BAD_DEPLOYMENT, FaultType.CONFIG_ERROR):
+                change_logger.log(
+                    ChangeEvent(
+                        timestamp=fault_win.start,
+                        service=target_service,
+                        change_type=(
+                            "deployment"
+                            if fault_type == FaultType.BAD_DEPLOYMENT
+                            else "config_change"
+                        ),
+                        old_version="v1.0.0",
+                        new_version="v1.0.1",
+                    )
+                )
+            elif not folder.changes_path.exists():
+                folder.changes_path.write_text(
+                    "timestamp,service,change_type,old_version,new_version\n",
+                    encoding="utf-8",
+                )
+
+            folder.label_path.write_text(
+                json.dumps(
+                    {
+                        "run_id": run_id,
+                        "root_cause_service": target_service,
+                        "fault_type": fault_type.value,
+                        "is_decoy_present": False,
+                    },
+                    indent=2,
+                ),
+                encoding="utf-8",
+            )
 
             with httpx.Client(timeout=EXPORT_TIMEOUT_SECONDS, transport=self.transport) as client:
                 exporters = build_exporters(self.settings, client)
