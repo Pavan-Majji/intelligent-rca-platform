@@ -5,13 +5,14 @@ import json
 import random
 from collections.abc import Sequence
 from dataclasses import dataclass
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 from app.faults._docker import CommandRunner, run_docker
 from app.faults.base import utc_iso
 
 CHANGES_COLUMNS = ("timestamp", "service", "change_type", "old_version", "new_version")
+REAL_CHANGE_TYPES = ("config", "deployment")
 
 
 @dataclass(frozen=True)
@@ -74,6 +75,16 @@ def pick_decoy_service(
     return generator.choice(candidates)
 
 
+def sample_change_timestamp(
+    fault_start: datetime,
+    rng: random.Random | None = None,
+) -> datetime:
+    """Sample a change timestamp 10-120 seconds before ``fault_start``."""
+    generator = rng or random.Random()
+    offset_seconds = generator.randint(10, 120)
+    return fault_start - timedelta(seconds=offset_seconds)
+
+
 def inject_decoy_change(
     run_dir: Path,
     *,
@@ -84,20 +95,20 @@ def inject_decoy_change(
     apply_docker: bool = False,
     runner: CommandRunner | None = None,
 ) -> str:
-    """Log a harmless restart/version_bump on a non-target service and return its name."""
+    """Log a harmless change matching real change types and timing, return decoy service."""
     generator = rng or random.Random()
     decoy_service = pick_decoy_service(services, target, rng=generator)
-    change_type = generator.choice(["restart", "version_bump"])
+    change_type = generator.choice(REAL_CHANGE_TYPES)
     old_ver = "1.0.0"
-    new_ver = "1.0.0" if change_type == "restart" else "1.0.1"
+    new_ver = "1.0.1" if change_type == "deployment" else "1.0.0-cfg"
+    event_ts = sample_change_timestamp(timestamp or datetime.now(UTC), rng=generator)
 
     if apply_docker:
         run_docker(["restart", decoy_service], runner=runner)
 
-    logger = ChangeLogger(run_dir)
-    logger.log(
+    ChangeLogger(run_dir).log(
         ChangeEvent(
-            timestamp=timestamp or datetime.now(UTC),
+            timestamp=event_ts,
             service=decoy_service,
             change_type=change_type,
             old_version=old_ver,
@@ -130,3 +141,23 @@ def write_label_json(
     }
     label_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     return label_path
+
+
+def summarize_change_offsets(run_dirs: Sequence[Path]) -> dict[str, list[float]]:
+    """Return minutes between each change and fault start for real vs. decoy changes."""
+    offsets: dict[str, list[float]] = {"real": [], "decoy": []}
+    for run_dir in run_dirs:
+        label_file = run_dir / "label.json"
+        csv_file = run_dir / "changes.csv"
+        if not label_file.exists() or not csv_file.exists():
+            continue
+        label = json.loads(label_file.read_text(encoding="utf-8"))
+        fault_start = datetime.fromisoformat(label["start"].replace("Z", "+00:00"))
+        decoy_svc = label.get("decoy_service")
+        with csv_file.open(encoding="utf-8") as handle:
+            for row in csv.DictReader(handle):
+                chg_ts = datetime.fromisoformat(row["timestamp"].replace("Z", "+00:00"))
+                minutes = (fault_start - chg_ts).total_seconds() / 60.0
+                bucket = "decoy" if row["service"] == decoy_svc else "real"
+                offsets[bucket].append(round(minutes, 3))
+    return offsets
