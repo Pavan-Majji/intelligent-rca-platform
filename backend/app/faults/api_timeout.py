@@ -1,31 +1,49 @@
-"""API timeout fault injector: adds severe latency on ``eth0`` to trigger timeouts."""
+"""API timeout fault injector using flagd failure flags (non-pausing)."""
+
+from collections.abc import Callable
+from typing import Any
+
+import httpx
 
 from app.domain.enums import FaultType
-from app.faults._docker import CommandRunner, run_docker
 from app.faults.base import FaultInjector
 from app.faults.registry import default_registry
+
+SERVICE_TIMEOUT_FLAGS: dict[str, str] = {
+    "payment": "paymentUnreachable",
+    "image-provider": "imageSlowLoad",
+    "shipping": "intlShippingSlowdown",
+}
 
 
 @default_registry.register
 class ApiTimeoutInjector(FaultInjector):
-    """Simulate API timeouts by injecting high network delay on the target."""
+    """Simulate API timeouts by enabling a flagd failure flag without pausing."""
 
     fault_type = FaultType.API_TIMEOUT
 
-    def __init__(self, timeout_delay_ms: int = 5000, runner: CommandRunner | None = None) -> None:
-        self._timeout_delay_ms = timeout_delay_ms
-        self._runner = runner
+    def __init__(
+        self,
+        flagd_url: str = "http://localhost:8080/feature",
+        http_post: Callable[..., Any] | None = None,
+    ) -> None:
+        self._flagd_url = flagd_url.rstrip("/")
+        self._http_post = http_post
 
-    def _docker(self, *args: str) -> None:
-        if self._runner is not None:
-            run_docker(args, runner=self._runner)
-        else:
-            run_docker(args)
+    def _set_flag(self, target: str, variant: str) -> None:
+        flag_name = SERVICE_TIMEOUT_FLAGS.get(target, "paymentUnreachable")
+        post_fn = self._http_post or httpx.post
+        response = post_fn(
+            f"{self._flagd_url}/api/write-to-file",
+            json={"flag": flag_name, "defaultVariant": variant},
+            timeout=5.0,
+        )
+        response.raise_for_status()
 
     def inject(self, target: str) -> None:
-        """Pause the target container to force API request timeouts."""
-        self._docker("pause", target)
+        """Enable the timeout/unreachable flagd flag for ``target``."""
+        self._set_flag(target, "on")
 
     def undo(self, target: str) -> None:
-        """Unpause the target container to restore API responses."""
-        self._docker("unpause", target)
+        """Disable the timeout/unreachable flagd flag for ``target``."""
+        self._set_flag(target, "off")

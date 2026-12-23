@@ -2,7 +2,7 @@
 
 import json
 import subprocess
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 import pytest
 
@@ -19,6 +19,16 @@ def _ok_runner(calls: list[list[str]]):
     return _run
 
 
+def _ok_post(http_calls: list[dict[str, object]]):
+    def _post(url: str, **kwargs: object) -> MagicMock:
+        http_calls.append({"url": url, **kwargs})
+        resp = MagicMock()
+        resp.raise_for_status.return_value = None
+        return resp
+
+    return _post
+
+
 def test_all_six_fault_types_registered() -> None:
     """Every FaultType enum member must be registered in default_registry."""
     assert set(default_registry.available()) == set(FaultType)
@@ -26,18 +36,31 @@ def test_all_six_fault_types_registered() -> None:
 
 @pytest.mark.parametrize("fault_type", list(FaultType))
 def test_each_injector_injects_and_undoes(fault_type: FaultType) -> None:
-    """Each injector calls docker on inject and undo without touching real Docker."""
+    """Each injector runs inject and undo without touching real Docker or network."""
     calls: list[list[str]] = []
+    http_calls: list[dict[str, object]] = []
     injector = default_registry.get(fault_type)
     assert injector is not None
 
-    with patch("app.faults._docker.subprocess.run", side_effect=_ok_runner(calls)):
+    with (
+        patch("app.faults._docker.subprocess.run", side_effect=_ok_runner(calls)),
+        patch("app.faults.api_timeout.httpx.post", side_effect=_ok_post(http_calls)),
+    ):
         window = injector.run("cart", 30, sleep=lambda _s: None)
 
-    assert len(calls) == 2
-    assert calls[0][0] == "docker"
-    assert calls[1][0] == "docker"
     assert window.start <= window.end
+    if fault_type == FaultType.API_TIMEOUT:
+        assert len(http_calls) == 2
+        assert http_calls[0]["json"]["defaultVariant"] == "on"  # type: ignore[index]
+        assert http_calls[1]["json"]["defaultVariant"] == "off"  # type: ignore[index]
+    elif fault_type == FaultType.BAD_DEPLOYMENT:
+        assert len(calls) == 4
+        assert "restart" in calls[1]
+        assert "restart" in calls[3]
+    else:
+        assert len(calls) == 2
+        assert calls[0][0] == "docker"
+        assert calls[1][0] == "docker"
 
 
 def test_undo_runs_even_when_sleep_raises() -> None:
