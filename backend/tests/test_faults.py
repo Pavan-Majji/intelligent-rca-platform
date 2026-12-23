@@ -57,6 +57,10 @@ def test_each_injector_injects_and_undoes(fault_type: FaultType) -> None:
         assert len(calls) == 4
         assert "restart" in calls[1]
         assert "restart" in calls[3]
+    elif fault_type == FaultType.NETWORK_DELAY:
+        assert len(calls) == 2
+        assert "tc" in calls[0] and "netem" in calls[0]
+        assert "pause" not in calls[0] and "unpause" not in calls[1]
     else:
         assert len(calls) == 2
         assert calls[0][0] == "docker"

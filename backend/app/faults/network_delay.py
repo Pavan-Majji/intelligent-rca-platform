@@ -8,7 +8,7 @@ from app.faults.registry import default_registry
 
 @default_registry.register
 class NetworkDelayInjector(FaultInjector):
-    """Inject packet delay on ``eth0`` inside the target container."""
+    """Inject packet-level latency on ``eth0`` without pausing the container."""
 
     fault_type = FaultType.NETWORK_DELAY
 
@@ -17,15 +17,25 @@ class NetworkDelayInjector(FaultInjector):
         self._runner = runner
 
     def _docker(self, *args: str) -> None:
-        if self._runner is not None:
-            run_docker(args, runner=self._runner)
-        else:
-            run_docker(args)
+        run_docker(args, runner=self._runner)
 
     def inject(self, target: str) -> None:
-        """Pause the target container to simulate severe network stall/delay."""
-        self._docker("pause", target)
+        """Add or replace a ``tc netem`` delay rule on ``eth0``."""
+        self._docker(
+            "exec",
+            "--privileged",
+            target,
+            "tc",
+            "qdisc",
+            "replace",
+            "dev",
+            "eth0",
+            "root",
+            "netem",
+            "delay",
+            f"{self._delay_ms}ms",
+        )
 
     def undo(self, target: str) -> None:
-        """Unpause the target container to restore network traffic."""
-        self._docker("unpause", target)
+        """Remove the ``tc netem`` rule from ``eth0``."""
+        self._docker("exec", "--privileged", target, "tc", "qdisc", "del", "dev", "eth0", "root")
