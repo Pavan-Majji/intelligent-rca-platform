@@ -14,6 +14,8 @@
 
 \## 1.1 Features Used in the Base Paper (MHP-RCA)
 
+**Base paper citation:** Z. Zhang, J. Wang, B. Li, Y. Liu, H. Wu, and P. C. K. Hung, "MHP-RCA: Multivariate Hawkes Process-based Root Cause Analysis in microservice systems," *Information and Software Technology*, vol. 189, art. 107938, 2026 (online Oct 2025), DOI: `10.1016/j.infsof.2025.107938`.
+
 
 
 \* Collects system metrics and audit logs to identify failures.
@@ -67,6 +69,8 @@
 
 
 \## 1.3 Overall Difference
+
+*Note: Differences below reflect architectural contrasts and expected hypotheses, not empirically proven advantages until evaluated on our runs.*
 
 
 
