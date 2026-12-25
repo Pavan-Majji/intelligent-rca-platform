@@ -1,5 +1,9 @@
 # Problem Formulation
 
+## 0. Revised Abstract Draft (Review 1 — A-3)
+
+Modern microservice architectures generate high-volume metrics, logs, and traces, yet diagnosing production incidents manually remains slow and error-prone during cascading failures and historical outages. Prior root-cause analysis work such as MHP-RCA (Z. Zhang et al., 2026, *Information and Software Technology*, vol. 189, art. 107938, DOI: `10.1016/j.infsof.2025.107938`) models causal relationships using multivariate Hawkes processes over metrics and audit logs, but leaves open questions around distributed trace coverage, software-change and deployment evidence, and distinguishing non-pausing timeout/latency faults (exact page/section citations verified against the MHP-RCA PDF in `docs/literature_review.md`). We formulate root-cause localization as a per-run service ranking task over controlled fault-injected runs combining telemetry, service dependencies, and software-change events (with leakage-safe decoys), evaluated on fault runs using Top-1, Top-3, and MRR with SHAP explanations on a lightweight FastAPI, React, and approved database stack.
+
 ## 1. Problem Statement & Overview
 Modern cloud-native applications are built using distributed microservices that continuously interact with one another. When a single service experiences a failure (such as high CPU/memory saturation, latency spikes, or database connection drops), the fault rapidly propagates across upstream and downstream dependencies. As a result, multiple connected services exhibit abnormal metrics, error logs, and delayed traces simultaneously—even though only one service is the true origin of the failure.
 
@@ -19,7 +23,7 @@ To solve this, we formulate Root Cause Analysis as a **supervised learning-to-ra
 
 2. **Target Label — Binary Classification (`1` or `0`)**
    * For each `(run_id, candidate_service)` sample, the target label is assigned as **`1`** if that specific service is the true injected root cause of the failure, and **`0`** for all other healthy or symptom-affected services in that run.
-   * Normal (no-fault) baseline runs contain all `0` labels and are used during feature engineering and false-positive checks, while being excluded from Top-k and MRR ranking calculations.
+   * **Normal (no-fault) runs (O-7):** Planned baseline runs with no fault injected (labelled `0` across all candidate services and tagged with `fault_type=none` / normal run prefix) are used during feature engineering and false-positive checks, while being strictly excluded from Top-k and MRR ranking calculations. *(Exact planned count of normal runs to be confirmed with team lead / campaign plan before full execution.)*
 
 3. **Ranking Objective — Score-Based Ordering per Run**
    * Instead of making isolated binary predictions, our models (**Random Forest**, **XGBoost Classifier**, and **XGBRanker**) output a continuous suspicion/relevance score for every candidate service within a given `run_id`.
