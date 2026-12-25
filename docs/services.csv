@@ -1,13 +1,11 @@
 service,calls
 frontend-proxy,"frontend,image-provider"
 frontend,"ad,cart,checkout,currency,product-catalog,recommendation,shipping"
-checkout,"cart,currency,email,kafka,payment,product-catalog,shipping"
+checkout,"cart,currency,email,payment,product-catalog,shipping"
 cart,valkey-cart
 product-catalog,astronomy-db
 recommendation,product-catalog
 shipping,quote
-accounting,
-fraud-detection,
 ad,
 currency,
 email,
@@ -16,4 +14,3 @@ quote,
 image-provider,
 valkey-cart,
 astronomy-db,
-kafka,"accounting,fraud-detection"
