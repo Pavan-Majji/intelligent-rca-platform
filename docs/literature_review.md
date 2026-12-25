@@ -14,6 +14,8 @@
 
 \## 1.1 Features Used in the Base Paper (MHP-RCA)
 
+**Base paper citation:** Z. Zhang, J. Wang, B. Li, Y. Liu, H. Wu, and P. C. K. Hung, "MHP-RCA: Multivariate Hawkes Process-based Root Cause Analysis in microservice systems," *Information and Software Technology*, vol. 189, art. 107938, 2026 (online Oct 2025), DOI: `10.1016/j.infsof.2025.107938`.
+
 
 
 \* Collects system metrics and audit logs to identify failures.
@@ -68,6 +70,8 @@
 
 \## 1.3 Overall Difference
 
+*Note: Differences below reflect architectural contrasts and expected hypotheses, not empirically proven advantages until evaluated on our runs.*
+
 
 
 The base paper uses an unsupervised causal-analysis approach (Hawkes process, Granger causality, Personalized PageRank) over metrics and audit logs. Our solution uses a supervised learning-to-rank approach trained on a labelled, fault-injected dataset built from metrics, logs, traces, dependencies and software change events, and explains each ranking with SHAP. Our main question is whether software-change evidence improves root-cause ranking, which we measure through ablation experiments.
@@ -116,7 +120,7 @@ The base paper uses an unsupervised causal-analysis approach (Hawkes process, Gr
 
 |---|---|---|---|---|---|---|---|---|---|---|---|
 
-| 1 | MHP-RCA: Multivariate Hawkes Process-based Root Cause Analysis in microservice systems | Z. Zhang, J. Wang, B. Li, Y. Liu, H. Wu, P. C. K. Hung | 2026 (online Oct 2025) | Information and Software Technology, vol. 189, art. 107938 | 10.1016/j.infsof.2025.107938 | Metrics + audit logs | BIRCH and DeepLog anomaly events, Hawkes process with Granger causality, Personalized PageRank | Bookinfo, Online-Boutique, Sock-Shop, Train Ticket (120 faults) | AC@1/3/5/10, Avg@3/5/10 | Average AC@1 of 27.9%; average improvement of 2.5% in AC@1 and 3.7% in AC@5 over the best baseline | Assumes a static causal graph within the window; asynchronous communication (RabbitMQ in Sock-Shop) disturbs causal inference; depends on high-quality data; efficiency may degrade with system size; limited testbeds; no traces and no change evidence |
+| 1 | MHP-RCA: Multivariate Hawkes Process-based Root Cause Analysis in microservice systems | Z. Zhang, J. Wang, B. Li, Y. Liu, H. Wu, P. C. K. Hung | 2026 (online Oct 2025) | Information and Software Technology, vol. 189, art. 107938 | 10.1016/j.infsof.2025.107938 | Metrics + audit logs | BIRCH and DeepLog anomaly events, Hawkes process with Granger causality, Personalized PageRank | Bookinfo, Online-Boutique, Sock-Shop, Train Ticket (120 faults) | AC@1/3/5/10, Avg@3/5/10 | Average AC@1 of 27.9%; average improvement of 2.5% in AC@1 and 3.7% in AC@5 over the best baseline | Assumes a static causal graph within the window; asynchronous communication (RabbitMQ in Sock-Shop) disturbs causal inference; depends on high-quality data; efficiency may degrade with system size; limited testbeds; no traces (PDF pp. 2-3: costly code instrumentation / code modifications for tracing context) and no change evidence |
 
 | 2 | Eadro: An End-to-End Troubleshooting Framework for Microservices on Multi-source Data | C. Lee, T. Yang, Z. Chen, Y. Su, M. R. Lyu | 2023 | ICSE 2023, pp. 1750-1762 | 10.1109/ICSE48619.2023.00150 | Traces + logs + KPIs (metrics) | End-to-end multi-task learning that models intra-service behaviour and inter-service dependencies; joint anomaly detection and root cause localization | Two benchmark microservice systems (Train Ticket, Social Network) | HR@k, NDCG@k for localization; precision, recall, F1 for detection | Outperforms state-of-the-art approaches by a large margin; ablation shows the benefit of multi-source data | Needs annotated training data and multi-source collection; cannot handle program-logic bugs; software changes are not an evidence source |
 
