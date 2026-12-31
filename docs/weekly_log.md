@@ -12,10 +12,11 @@ Add one row after each Thursday review.
 
 | Week | Dates | Done | Not done / carried over | Guide feedback | Signed off |
 |---|---|---|---|---|---|
-| 1 | 9–10 Dec 2026 | Repo setup (`FastAPI`, `React/Vite`, CI/CD, `contracts.md`), ML problem formulation (`problem_formulation.md`), telemetry signals spec (`signals.md`), 22 `flagd` flags mapped to 6 fault types (`flags_note.md`). | Live OTel Demo baseline & exporters. | Keep contracts strict; avoid data leakage. | Yes |
-| 2 | 16–17 Dec 2026 | OTel Demo running in lightweight mode (15 candidate services, `services.csv`), 8-paper literature review (`literature_review.md`), 6-category fault catalogue (`fault_catalogue.md`), normal baseline export (`712` metrics, `2,976` traces, `7,785` logs). | Fault injectors & `ExperimentRunner`. | Verify Jaeger v3 & Prometheus alignment. | Yes |
-| 3 | 23–24 Dec 2026 | `ExperimentRunner` CLI (`300s` baseline + `300s` fault + auto-undo + UTC export), all 6 fault injector classes, Prometheus/Jaeger v3/Docker logs exporters, `Top-1`/`Top-3`/`MRR` + 5-fold `GroupKFold` split (`SRS.md`). | Pilot runs & `changes.csv` decoy integration. | Ensure `undo` always runs on interrupt. | Yes |
-| 4 | 30–31 Dec 2026 | Leakage-safe `ChangeLogger` & decoy helper, `run_loader.py` & `audit_runs.py` (`142/142` backend tests passing), Review 1 PPT & UML diagrams, and **full 240-run fault-injection campaign (`R0001`–`R0240`, all `240` runs `ok` in `runs/run_log.csv`)**. | Feature matrix (`dataset_v1.csv`), ML model training (`RF`, `XGBoost`, `XGBRanker`) & SHAP integration. | — | Yes |
+| 1 | 9–10 Dec 2026 | Repo setup (`FastAPI`, `React/Vite`, CI/CD, `contracts.md`), ML problem formulation (`problem_formulation.md`), telemetry signals spec (`signals.md`), 22 `flagd` flags mapped to 6 fault types (`flags_note.md`). | Live OTel Demo baseline & exporters. | — | Yes |
+| 2 | 16–17 Dec 2026 | OTel Demo running in lightweight mode (15 candidate services, `services.csv`), 8-paper literature review (`literature_review.md`), 6-category fault catalogue (`fault_catalogue.md`), normal baseline export (`712` metrics, `2,976` traces, `7,785` logs). | Fault injectors & `ExperimentRunner`. | — | Yes |
+| 3 | 23–24 Dec 2026 | `ExperimentRunner` CLI (`300s` baseline + `300s` fault + auto-undo + UTC export), all 6 fault injector classes, Prometheus/Jaeger v3/Docker logs exporters, `Top-1`/`Top-3`/`MRR` + 5-fold `GroupKFold` split (`SRS.md`). | Pilot runs & `changes.csv` decoy integration. | — | Yes |
+| 4 | 30–31 Dec 2026 | Leakage-safe `ChangeLogger` & decoy helper, `run_loader.py` & `audit_runs.py` (`142/142` backend tests passing), `XGBRanker` + Use Case diagram (`PR #25`), and Review 1 PPT & UML diagrams. | Full 240-run campaign execution. | — | Yes |
+| 5 | 31 Dec 2026 | **Full 240-run fault-injection campaign (`R0001`–`R0240`, all `240` runs `ok` in `runs/run_log.csv`)**, `run_campaign.ps1` fix, cleanup of pre-fix archives/caches, docs sync, and `main` push (`5185dd3`). | Feature matrix (`dataset_v1.csv`), ML training (`RF`, `XGBoost`, `XGBRanker`) & SHAP integration. | — | Yes |
 
 ---
 
@@ -59,9 +60,20 @@ Add one row after each Thursday review.
 | Member | Tasks Completed | Exact Files | Commit Date & Hash | Status | Remarks |
 |---|---|---|---|---|---|
 | **Teja** | Implemented `changes.csv` logger and decoy-change helper (leakage-safe separation) + unit tests (`PR #20`). | `backend/app/faults/changes.py`, `backend/app/faults/__init__.py`, `backend/tests/test_changes.py` | **19 Dec 2026** [`e44930a`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/e44930a) | ✅ Done | Zero leakage verified |
-| **Pavan (Team Lead)** | Completed 20 pilot runs (`R0001`–`R0020`), wired `ChangeLogger` + `label.json` into `ExperimentRunner`, fixed `run_campaign.ps1` skip logic (only skip if `status=ok` in `run_log.csv`), completed **full 240-run campaign (`R0001`–`R0240`, all 240 `ok`)**, cleaned old pre-fix archive folders and caches, and synced docs. | `runs/`, `runs/run_log.csv`, `backend/run_campaign.ps1`, `backend/app/runner/experiment_runner.py`, `docs/*.md` | **20 Dec 2026** [`652b5ad`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/652b5ad) *(Campaign completed **31 Dec 2026**)* | ✅ Done | All 240 unique runs verified `ok` (`0` missing) |
+| **Pavan (Team Lead)** | Completed 20 pilot runs (`R0001`–`R0020`), wired `ChangeLogger` + `label.json` into `ExperimentRunner`, and finalized Review 1 PPT & System Architecture diagram. | `runs/`, `runs/run_log.csv`, `backend/app/runner/experiment_runner.py` | **20 Dec 2026** [`652b5ad`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/652b5ad) | ✅ Done | Pilot runs & wiring complete |
 | **Manideep** | Built `run_loader.py`, `audit_runs.py`, and fixed Jaeger v3 trace span loss with unit tests (`PR #22`). | `backend/app/telemetry/run_loader.py`, `audit_runs.py`, `traces_exporter.py`, `backend/tests/test_run_loader.py`, `test_audit_runs.py` | **20 Dec 2026** [`6bf9c0f`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/6bf9c0f) | ✅ Done | `142/142` backend tests pass |
-| **Ananya** | Implement `XGBRanker` & results-table code + finalize Use Case diagram (`docs/diagrams/`). | `backend/app/ml/`, `docs/diagrams/` | — | ⏳ Pending | Ready to start with completed 240 runs |
+| **Ananya** | Implemented `XGBRanker` (`ranker.py`), evaluation results table (`report.py`), unit tests, and finalized Use Case diagram (`PR #25`). | `backend/app/ml/ranker.py`, `backend/app/ml/report.py`, `tests/test_xgbranker_and_table.py`, `docs/diagrams/use_case_diagram.png` | **26 Dec 2026** [`22f6dee`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/22f6dee) | ✅ Done | `XGBRanker` + Use Case diagram complete |
+
+---
+
+### Week 5 (Thu 31 Dec 2026 | Phase 2–3: Full 240-Run Campaign & Handover)
+
+| Member | Tasks Completed | Exact Files | Commit Date & Hash | Status | Remarks |
+|---|---|---|---|---|---|
+| **Pavan (Team Lead)** | Fixed `run_campaign.ps1` skip logic (only skip if `status=ok` in `run_log.csv`), completed **full 240-run campaign (`R0001`–`R0240`, all 240 `ok`, 0 missing)**, cleaned old pre-fix archive folders and caches, synced `docs/*.md`, verified `142/142` `pytest`, and pushed to `main`. | `backend/run_campaign.ps1`, `docs/*.md`, `data/samples/` | **31 Dec 2026** [`5185dd3`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/5185dd3) | ✅ Done | Campaign 100% complete; ready for `dataset_v1.csv` & ML training |
+| **Teja** | Updated `api_timeout.py` & `network_delay.py` fault injectors + `test_faults.py`; all 6 fault injectors ran cleanly across all 240 campaign runs. | `backend/app/faults/api_timeout.py`, `backend/app/faults/network_delay.py`, `backend/tests/test_faults.py` | **31 Dec 2026** [`5185dd3`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/5185dd3) | ✅ Done | Zero fault-injection failures across 240 runs |
+| **Manideep** | Build feature matrix `dataset_v1.csv` from all 240 exported runs (`runs/R0001`–`R0240`) and verify telemetry feature integrity. | `backend/app/telemetry/` | — | ⏳ Pending | Next step after 240-run campaign |
+| **Ananya** | Train & evaluate ML models (`RF`, `XGBoost`, `XGBRanker`) with 5-fold `GroupKFold` on `dataset_v1.csv` and generate `Top-1`/`Top-3`/`MRR` + SHAP explanations. | `backend/app/ml/` | — | ⏳ Pending | Depends on `dataset_v1.csv` |
 
 ---
 
