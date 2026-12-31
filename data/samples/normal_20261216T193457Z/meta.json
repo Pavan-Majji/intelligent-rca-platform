@@ -1,0 +1,35 @@
+{
+  "kind": "sample",
+  "status": "completed",
+  "demo_version": "3.1.0",
+  "window_start": "2026-12-16T19:24:57Z",
+  "window_end": "2026-12-16T19:34:57Z",
+  "step_seconds": 60,
+  "logs_source": "auto",
+  "queries": {
+    "request_rate": "sum by (service_name) (rate(traces_span_metrics_calls_total[2m]))",
+    "error_rate": "sum by (service_name) (rate(traces_span_metrics_calls_total{status_code=\"STATUS_CODE_ERROR\"}[2m]))",
+    "latency_p50_ms": "histogram_quantile(0.5, sum by (le, service_name) (rate(traces_span_metrics_duration_milliseconds_bucket[2m])))",
+    "latency_p95_ms": "histogram_quantile(0.95, sum by (le, service_name) (rate(traces_span_metrics_duration_milliseconds_bucket[2m])))",
+    "latency_p99_ms": "histogram_quantile(0.99, sum by (le, service_name) (rate(traces_span_metrics_duration_milliseconds_bucket[2m])))",
+    "process_cpu": "sum by (service_name) (rate(process_cpu_seconds_total[2m]))"
+  },
+  "note": "",
+  "counts": {
+    "metrics": 754,
+    "traces": 3404,
+    "logs": 8671
+  },
+  "empty_queries": [
+    "process_cpu"
+  ],
+  "traces_truncated_services": [
+    "cart",
+    "flagd",
+    "frontend",
+    "frontend-web",
+    "image-provider",
+    "load-generator",
+    "product-catalog"
+  ]
+}

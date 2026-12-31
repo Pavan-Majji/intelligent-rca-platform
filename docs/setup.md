@@ -65,3 +65,10 @@ python -m app.telemetry.doctor
 3. **Grafana `x509: certificate signed by unknown authority`:** Corporate/college SSL proxy blocks online plugin download. Comment out `GF_INSTALL_PLUGINS` in `compose.observability.yaml` and recreate `grafana`.
 4. **Products not showing in Astronomy Shop:** Run `docker compose restart product-catalog checkout` and wait ~60s.
 5. **Locust `/loadgen/` returns `upstream connect error`:** Use the direct mapped host port from `docker compose port load-generator 8089`.
+
+---
+
+## 5. Post-Campaign Workflow (After `R0001`–`R0240` Complete)
+Once all 240 runs are exported to `runs/`:
+- **OTel Demo Docker is no longer required** for feature building, ML training, or dashboard serving (you can stop OTel Demo containers to free RAM).
+- **PostgreSQL** (local or Docker) is required for storing/serving runs, predictions, and SHAP evidence via FastAPI (`:8000`) and React/Vite (`:5173`).

@@ -42,8 +42,14 @@ def test_each_injector_injects_and_undoes(fault_type: FaultType) -> None:
     injector = default_registry.get(fault_type)
     assert injector is not None
 
+    def _ok_get(*_args: object, **_kwargs: object) -> MagicMock:
+        resp = MagicMock()
+        resp.json.return_value = {"flags": {"paymentUnreachable": {"defaultVariant": "off"}}}
+        return resp
+
     with (
         patch("app.faults._docker.subprocess.run", side_effect=_ok_runner(calls)),
+        patch("app.faults.api_timeout.httpx.get", side_effect=_ok_get),
         patch("app.faults.api_timeout.httpx.post", side_effect=_ok_post(http_calls)),
     ):
         window = injector.run("cart", 30, sleep=lambda _s: None)
@@ -51,8 +57,12 @@ def test_each_injector_injects_and_undoes(fault_type: FaultType) -> None:
     assert window.start <= window.end
     if fault_type == FaultType.API_TIMEOUT:
         assert len(http_calls) == 2
-        assert http_calls[0]["json"]["defaultVariant"] == "on"  # type: ignore[index]
-        assert http_calls[1]["json"]["defaultVariant"] == "off"  # type: ignore[index]
+        assert (
+            http_calls[0]["json"]["data"]["flags"]["paymentUnreachable"]["defaultVariant"] == "on"
+        )  # type: ignore[index]
+        assert (
+            http_calls[1]["json"]["data"]["flags"]["paymentUnreachable"]["defaultVariant"] == "off"
+        )  # type: ignore[index]
     elif fault_type == FaultType.BAD_DEPLOYMENT:
         assert len(calls) == 4
         assert "restart" in calls[1]

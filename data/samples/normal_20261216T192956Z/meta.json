@@ -1,0 +1,23 @@
+{
+  "kind": "sample",
+  "status": "failed",
+  "demo_version": "3.1.0",
+  "window_start": "2026-12-16T19:19:56Z",
+  "window_end": "2026-12-16T19:29:56Z",
+  "step_seconds": 60,
+  "logs_source": "auto",
+  "queries": {
+    "request_rate": "sum by (service_name) (rate(traces_span_metrics_calls_total[2m]))",
+    "error_rate": "sum by (service_name) (rate(traces_span_metrics_calls_total{status_code=\"STATUS_CODE_ERROR\"}[2m]))",
+    "latency_p50_ms": "histogram_quantile(0.5, sum by (le, service_name) (rate(traces_span_metrics_duration_milliseconds_bucket[2m])))",
+    "latency_p95_ms": "histogram_quantile(0.95, sum by (le, service_name) (rate(traces_span_metrics_duration_milliseconds_bucket[2m])))",
+    "latency_p99_ms": "histogram_quantile(0.99, sum by (le, service_name) (rate(traces_span_metrics_duration_milliseconds_bucket[2m])))",
+    "process_cpu": "sum by (service_name) (rate(process_cpu_seconds_total[2m]))"
+  },
+  "note": "",
+  "error": "Jaeger returned 0 traces for window 2026-12-16T19:19:56Z - 2026-12-16T19:29:56Z.",
+  "empty_queries": [
+    "process_cpu"
+  ],
+  "traces_truncated_services": []
+}

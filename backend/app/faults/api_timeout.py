@@ -25,20 +25,29 @@ class ApiTimeoutInjector(FaultInjector):
     def __init__(
         self,
         flagd_url: str = "http://localhost:8080/feature",
+        http_get: Callable[..., Any] | None = None,
         http_post: Callable[..., Any] | None = None,
     ) -> None:
         self._flagd_url = flagd_url.rstrip("/")
+        self._http_get = http_get
         self._http_post = http_post
 
     def _set_flag(self, target: str, variant: str) -> None:
         flag_name = SERVICE_TIMEOUT_FLAGS.get(target, "paymentUnreachable")
+        get_fn = self._http_get or httpx.get
         post_fn = self._http_post or httpx.post
-        response = post_fn(
+
+        read_resp = get_fn(f"{self._flagd_url}/api/read-file", timeout=5.0)
+        read_resp.raise_for_status()
+        data = read_resp.json()
+        data.setdefault("flags", {}).setdefault(flag_name, {})["defaultVariant"] = variant
+
+        write_resp = post_fn(
             f"{self._flagd_url}/api/write-to-file",
-            json={"flag": flag_name, "defaultVariant": variant},
+            json={"data": data},
             timeout=5.0,
         )
-        response.raise_for_status()
+        write_resp.raise_for_status()
 
     def inject(self, target: str) -> None:
         """Enable the timeout/unreachable flagd flag for ``target``."""

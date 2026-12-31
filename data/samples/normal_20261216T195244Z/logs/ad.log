@@ -1,0 +1,148 @@
+2026-12-16T19:42:59.183436557Z 2026-12-16 19:42:59 - oteldemo.AdService - Served 2 random ads for unmatched context keys [books] in 0 ms trace_id=b92ecbed0473d84dcb5d50b9274b2e7f span_id=0d11e052822f14d3 trace_flags=01 
+2026-12-16T19:44:05.981678550Z 2026-12-16 19:44:05 - oteldemo.AdService - Served 2 random ads in 0 ms trace_id=30a597662df23013ffe2545641742d8a span_id=0ae56115dfb583cf trace_flags=01 
+2026-12-16T19:44:16.708669311Z 2026-12-16 19:44:16 - oteldemo.AdService - Served 3 ads for context keys [accessories] in 1 ms trace_id=16874df3b6dadc452f8887e6474ab998 span_id=e4035f7fdb50721d trace_flags=01 
+2026-12-16T19:44:38.336692816Z 2026-12-16 19:44:38 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=27f7c092440f5cc6ae7058ed536fdd53 span_id=3cb92ce0bdce0d26 trace_flags=01 
+2026-12-16T19:44:40.133797945Z 2026-12-16 19:44:40 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=636e3ddb95fbaf2faaa9b0d76d08912e span_id=dbf9fb95f05df44c trace_flags=01 
+2026-12-16T19:44:56.756503207Z 2026-12-16 19:44:56 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=ef696425409765b1e740b5410ec86912 span_id=3bf9cf3125f7bb56 trace_flags=01 
+2026-12-16T19:45:01.006100596Z 2026-12-16 19:45:00 - oteldemo.AdService - Served 1 ads for context keys [assembly] in 2 ms trace_id=fe4e29197e7ed604ada4e5c0f3283e3b span_id=28b90ddb5a3a9d14 trace_flags=01 
+2026-12-16T19:45:08.006059518Z 2026-12-16 19:45:07 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=2dd15f05aebe8f523c90bec562a4f093 span_id=40dcadc8c77cb084 trace_flags=01 
+2026-12-16T19:45:18.673216659Z 2026-12-16 19:45:18 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=1b7b0ae197966f527ded44f235e697af span_id=717f6a738e54bf23 trace_flags=01 
+2026-12-16T19:45:23.050934183Z 2026-12-16 19:45:23 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=14649c4bd2fe69dbda64b5adb6d6cf31 span_id=81d60cc731429d01 trace_flags=01 
+2026-12-16T19:45:27.200005759Z 2026-12-16 19:45:27 - oteldemo.AdService - Served 2 random ads for unmatched context keys [books] in 1 ms trace_id=6190ea9e5fc6e36d42d297bd1b2cc1d4 span_id=985eabfbca525275 trace_flags=01 
+2026-12-16T19:45:59.862883317Z 2026-12-16 19:45:59 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=50e711bfc2808c7c14673ec02c074465 span_id=46067e1291f9bc9b trace_flags=01 
+2026-12-16T19:46:02.598091354Z 2026-12-16 19:46:02 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 2 ms trace_id=7b8f832a1fb8e875674a5292e80b32f1 span_id=2f94f90a088895fe trace_flags=01 
+2026-12-16T19:46:34.718732770Z 2026-12-16 19:46:34 - oteldemo.AdService - Served 2 random ads in 0 ms trace_id=709e33179971fe503d511fe7a2fc3955 span_id=91c993ec38d69609 trace_flags=01 
+2026-12-16T19:46:39.368076188Z 2026-12-16 19:46:39 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=8df3ff7e3159515715a41de37e3b7cd8 span_id=e128d6d43f266407 trace_flags=01 
+2026-12-16T19:47:02.836567047Z 2026-12-16 19:47:02 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=8e0ee6cea4164001ad18e56e4f6265bb span_id=9c46a6f47119fb10 trace_flags=01 
+2026-12-16T19:47:06.432884624Z 2026-12-16 19:47:06 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=9696dd170a1f973e7aeabac3b6eef770 span_id=e343f04945caa8bc trace_flags=01 
+2026-12-16T19:47:09.283691649Z 2026-12-16 19:47:09 - oteldemo.AdService - Served 1 ads for context keys [telescopes] in 0 ms trace_id=8afbcbc8ac5477faff0fcfcd7dc0d1a4 span_id=52fdbf9036f57f76 trace_flags=01 
+2026-12-16T19:47:13.701422614Z 2026-12-16 19:47:13 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 4 ms trace_id=4a4915c3b7c0fec23bba07d95b611acb span_id=421e7eadf0ba0d88 trace_flags=01 
+2026-12-16T19:47:15.696925622Z 2026-12-16 19:47:15 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 2 ms trace_id=992b52a8921a8d46c4bb0f8edcfadcd2 span_id=b3f7b02c41d75758 trace_flags=01 
+2026-12-16T19:47:29.387212362Z 2026-12-16 19:47:29 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=434908a5bf84bd58e61668d17d88dd97 span_id=d45f72cfbb21285b trace_flags=01 
+2026-12-16T19:47:31.876700098Z 2026-12-16 19:47:31 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=f5898a40aa2342853da17253cd63ba64 span_id=7c6aad0086a2d217 trace_flags=01 
+2026-12-16T19:47:50.279487061Z 2026-12-16 19:47:50 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=3c35856265ed65fa1e44667c89e3e250 span_id=9e6622cfdaa2259a trace_flags=01 
+2026-12-16T19:48:03.477186961Z 2026-12-16 19:48:03 - oteldemo.AdService - Served 1 ads for context keys [travel] in 0 ms trace_id=b29ad3412d2b68a1bf289441eccb9181 span_id=65541a7bfe81a085 trace_flags=01 
+2026-12-16T19:48:16.731737745Z 2026-12-16 19:48:16 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 2 ms trace_id=dc62adece89bc592ba2cf0c219bb76ce span_id=73163ffcf8de9a77 trace_flags=01 
+2026-12-16T19:48:38.967248697Z 2026-12-16 19:48:38 - oteldemo.AdService - Served 3 ads for context keys [accessories] in 0 ms trace_id=c61139fd35dd5f208bdaa85c05ef4064 span_id=b35d543267514e4a trace_flags=01 
+2026-12-16T19:48:41.881536119Z 2026-12-16 19:48:41 - oteldemo.AdService - Served 1 ads for context keys [assembly] in 0 ms trace_id=836dfa47b3af8c29cd2ea2230633cd2b span_id=6fd2db35e954bc36 trace_flags=01 
+2026-12-16T19:48:43.950843555Z 2026-12-16 19:48:43 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=11cbb031580c3936e0f20a30a6d5234a span_id=c5089376d5eb6f98 trace_flags=01 
+2026-12-16T19:48:53.653052286Z 2026-12-16 19:48:53 - oteldemo.AdService - Served 3 ads for context keys [accessories] in 0 ms trace_id=fc3321b000dd1bf19febb10dbfabd5e1 span_id=36be1ed8d015d6b4 trace_flags=01 
+2026-12-16T19:49:01.200791778Z 2026-12-16 19:49:01 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=120ce9270dc6168867767f3488e865d7 span_id=d08849630c368c31 trace_flags=01 
+2026-12-16T19:49:13.762311823Z 2026-12-16 19:49:13 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=4f9eb2bfaba0f089327d8d057e39523f span_id=e21f263259aa724a trace_flags=01 
+2026-12-16T19:49:14.158421487Z 2026-12-16 19:49:14 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=0993448ff91a43f8a2b20668958182c8 span_id=56cd4b9d9bcb4509 trace_flags=01 
+2026-12-16T19:49:31.752831110Z 2026-12-16 19:49:31 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=0e149fa27f065424a516ef0ddefee4fd span_id=001429074b3b98e7 trace_flags=01 
+2026-12-16T19:50:11.171332179Z 2026-12-16 19:50:11 - oteldemo.AdService - Served 1 ads for context keys [telescopes] in 0 ms trace_id=d42dd2b695022fdd46d58e414507ad0d span_id=8f303f17e6995095 trace_flags=01 
+2026-12-16T19:50:14.304695810Z 2026-12-16 19:50:14 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=34ed12098bd0745bde8f61a3e9eae363 span_id=301ac0ed167b31c6 trace_flags=01 
+2026-12-16T19:50:16.148068942Z 2026-12-16 19:50:16 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=e04976feb4ae56ba8f4260596a08c7cc span_id=5798cd4a276a97de trace_flags=01 
+2026-12-16T19:50:52.324785266Z 2026-12-16 19:50:52 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=44fd593da471eb9f84beae597b75a4e5 span_id=52cec91e408d1147 trace_flags=01 
+2026-12-16T19:51:03.110964338Z 2026-12-16 19:51:03 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=183f3717adf3f924c9630cd68bdd8084 span_id=90b505971564e6c8 trace_flags=01 
+2026-12-16T19:51:16.211568029Z 2026-12-16 19:51:16 - oteldemo.AdService - Served 1 ads for context keys [telescopes] in 0 ms trace_id=6920cc3565521c7c6ae4c431cb3ecaf6 span_id=a3332b569f121e3c trace_flags=01 
+2026-12-16T19:51:19.369094645Z 2026-12-16 19:51:19 - oteldemo.AdService - Served 1 ads for context keys [assembly] in 0 ms trace_id=5a149b56e6cc5bc7b902c945af2bd1b1 span_id=780424944cf70f5b trace_flags=01 
+2026-12-16T19:51:25.648153129Z 2026-12-16 19:51:25 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=2dd91f1f8b57fb6a80d6bd7ba66848ce span_id=f92951b849009257 trace_flags=01 
+2026-12-16T19:51:26.835113831Z 2026-12-16 19:51:26 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=3d831ccecc7ed447b070809707bc3ee8 span_id=dca8b627213284b6 trace_flags=01 
+2026-12-16T19:51:49.389779483Z 2026-12-16 19:51:49 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=9410dac3418f5af2345530c6696c4496 span_id=27de6916d719496f trace_flags=01 
+2026-12-16T19:51:50.316898012Z 2026-12-16 19:51:50 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=f203d2d2fb6e0df58bd75b71c851a008 span_id=d6eadcf95a8a1193 trace_flags=01 
+2026-12-16T19:51:59.137309675Z 2026-12-16 19:51:59 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=6af7c349a31076f9d79512fc40588143 span_id=db699b21d3d52d54 trace_flags=01 
+2026-12-16T19:52:15.562405304Z 2026-12-16 19:52:15 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 0 ms trace_id=8331b17513a5e921362789d13ccb6dea span_id=365dd4a69a4d51b1 trace_flags=01 
+2026-12-16T19:52:16.418647142Z 2026-12-16 19:52:16 - oteldemo.AdService - Served 1 ads for context keys [binoculars] in 1 ms trace_id=e5a53d60dc5f97a743a1108c32865d96 span_id=b25a7db0f3adcaea trace_flags=01 
+2026-12-16T19:52:18.407698477Z 2026-12-16 19:52:18 - oteldemo.AdService - Served 2 random ads in 0 ms trace_id=316765ab5f37e5843a2bd5a2468b36d4 span_id=7bad8eb0251b833e trace_flags=01 
+2026-12-16T19:42:44.078554641Z Dec 16, 2026 7:42:44 PM io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport notifyTerminated
+2026-12-16T19:42:44.078632835Z INFO: Transport failed
+2026-12-16T19:42:44.078640205Z io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2Exception: HTTP/2 client preface string missing or corrupt. Hex dump for received bytes: 0a
+2026-12-16T19:42:44.078710089Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2Exception.connectionError(Http2Exception.java:98)
+2026-12-16T19:42:44.078727571Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler$PrefaceDecoder.readClientPrefaceString(Http2ConnectionHandler.java:326)
+2026-12-16T19:42:44.078732789Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler$PrefaceDecoder.decode(Http2ConnectionHandler.java:255)
+2026-12-16T19:42:44.078737457Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler.decode(Http2ConnectionHandler.java:473)
+2026-12-16T19:42:44.078742261Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:545)
+2026-12-16T19:42:44.078746716Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:484)
+2026-12-16T19:42:44.078751299Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:296)
+2026-12-16T19:42:44.078755689Z 	at io.grpc.netty.shaded.io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357)
+2026-12-16T19:42:44.078760856Z 	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+2026-12-16T19:42:44.078765233Z 	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+2026-12-16T19:42:44.078769983Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:804)
+2026-12-16T19:42:44.078782154Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.handle(AbstractEpollChannel.java:487)
+2026-12-16T19:42:44.078787048Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler$DefaultEpollIoRegistration.handle(EpollIoHandler.java:349)
+2026-12-16T19:42:44.078791602Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler.processReady(EpollIoHandler.java:548)
+2026-12-16T19:42:44.078798848Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:491)
+2026-12-16T19:42:44.078803420Z 	at io.grpc.netty.shaded.io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+2026-12-16T19:42:44.078808315Z 	at io.grpc.netty.shaded.io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+2026-12-16T19:42:44.078812847Z 	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+2026-12-16T19:42:44.078817736Z 	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+2026-12-16T19:42:44.078822234Z 	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+2026-12-16T19:42:44.078835106Z 	at java.base/java.lang.Thread.run(Unknown Source)
+2026-12-16T19:42:44.078839650Z 
+2026-12-16T19:45:52.921961267Z Dec 16, 2026 7:45:52 PM io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport notifyTerminated
+2026-12-16T19:45:52.922035340Z INFO: Transport failed
+2026-12-16T19:45:52.922043214Z io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2Exception: HTTP/2 client preface string missing or corrupt. Hex dump for received bytes: 0a
+2026-12-16T19:45:52.922049283Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2Exception.connectionError(Http2Exception.java:98)
+2026-12-16T19:45:52.922055156Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler$PrefaceDecoder.readClientPrefaceString(Http2ConnectionHandler.java:326)
+2026-12-16T19:45:52.922060265Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler$PrefaceDecoder.decode(Http2ConnectionHandler.java:255)
+2026-12-16T19:45:52.922065830Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler.decode(Http2ConnectionHandler.java:473)
+2026-12-16T19:45:52.922091958Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:545)
+2026-12-16T19:45:52.922096541Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:484)
+2026-12-16T19:45:52.922100480Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:296)
+2026-12-16T19:45:52.922104054Z 	at io.grpc.netty.shaded.io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357)
+2026-12-16T19:45:52.922107603Z 	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+2026-12-16T19:45:52.922111027Z 	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+2026-12-16T19:45:52.922114755Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:804)
+2026-12-16T19:45:52.922118223Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.handle(AbstractEpollChannel.java:487)
+2026-12-16T19:45:52.922121643Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler$DefaultEpollIoRegistration.handle(EpollIoHandler.java:349)
+2026-12-16T19:45:52.922125138Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler.processReady(EpollIoHandler.java:548)
+2026-12-16T19:45:52.922130981Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:491)
+2026-12-16T19:45:52.922134463Z 	at io.grpc.netty.shaded.io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+2026-12-16T19:45:52.922137921Z 	at io.grpc.netty.shaded.io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+2026-12-16T19:45:52.922141374Z 	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+2026-12-16T19:45:52.922145084Z 	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+2026-12-16T19:45:52.922148401Z 	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+2026-12-16T19:45:52.922151830Z 	at java.base/java.lang.Thread.run(Unknown Source)
+2026-12-16T19:45:52.922155264Z 
+2026-12-16T19:47:29.640268482Z Dec 16, 2026 7:47:29 PM io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport notifyTerminated
+2026-12-16T19:47:29.640432536Z INFO: Transport failed
+2026-12-16T19:47:29.640463976Z io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2Exception: HTTP/2 client preface string missing or corrupt. Hex dump for received bytes: 0a
+2026-12-16T19:47:29.640475365Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2Exception.connectionError(Http2Exception.java:98)
+2026-12-16T19:47:29.640493661Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler$PrefaceDecoder.readClientPrefaceString(Http2ConnectionHandler.java:326)
+2026-12-16T19:47:29.640509487Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler$PrefaceDecoder.decode(Http2ConnectionHandler.java:255)
+2026-12-16T19:47:29.640516126Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler.decode(Http2ConnectionHandler.java:473)
+2026-12-16T19:47:29.640522223Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:545)
+2026-12-16T19:47:29.640528454Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:484)
+2026-12-16T19:47:29.640534697Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:296)
+2026-12-16T19:47:29.640540783Z 	at io.grpc.netty.shaded.io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357)
+2026-12-16T19:47:29.640547314Z 	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+2026-12-16T19:47:29.640553452Z 	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+2026-12-16T19:47:29.640588624Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:804)
+2026-12-16T19:47:29.640597466Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.handle(AbstractEpollChannel.java:487)
+2026-12-16T19:47:29.640602204Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler$DefaultEpollIoRegistration.handle(EpollIoHandler.java:349)
+2026-12-16T19:47:29.640607183Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler.processReady(EpollIoHandler.java:548)
+2026-12-16T19:47:29.640618734Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:491)
+2026-12-16T19:47:29.640623673Z 	at io.grpc.netty.shaded.io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+2026-12-16T19:47:29.640628173Z 	at io.grpc.netty.shaded.io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+2026-12-16T19:47:29.640632732Z 	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+2026-12-16T19:47:29.640637246Z 	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+2026-12-16T19:47:29.640655859Z 	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+2026-12-16T19:47:29.640661624Z 	at java.base/java.lang.Thread.run(Unknown Source)
+2026-12-16T19:47:29.640666283Z 
+2026-12-16T19:49:33.319336500Z Dec 16, 2026 7:49:33 PM io.grpc.netty.shaded.io.grpc.netty.NettyServerTransport notifyTerminated
+2026-12-16T19:49:33.319388891Z INFO: Transport failed
+2026-12-16T19:49:33.319394747Z io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2Exception: HTTP/2 client preface string missing or corrupt. Hex dump for received bytes: 0a
+2026-12-16T19:49:33.319398871Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2Exception.connectionError(Http2Exception.java:98)
+2026-12-16T19:49:33.319402974Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler$PrefaceDecoder.readClientPrefaceString(Http2ConnectionHandler.java:326)
+2026-12-16T19:49:33.319406476Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler$PrefaceDecoder.decode(Http2ConnectionHandler.java:255)
+2026-12-16T19:49:33.319409916Z 	at io.grpc.netty.shaded.io.netty.handler.codec.http2.Http2ConnectionHandler.decode(Http2ConnectionHandler.java:473)
+2026-12-16T19:49:33.319413490Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:545)
+2026-12-16T19:49:33.319417206Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:484)
+2026-12-16T19:49:33.319421209Z 	at io.grpc.netty.shaded.io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:296)
+2026-12-16T19:49:33.319425707Z 	at io.grpc.netty.shaded.io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357)
+2026-12-16T19:49:33.319429939Z 	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+2026-12-16T19:49:33.319433614Z 	at io.grpc.netty.shaded.io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+2026-12-16T19:49:33.319437234Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:804)
+2026-12-16T19:49:33.319441282Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.handle(AbstractEpollChannel.java:487)
+2026-12-16T19:49:33.319445255Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler$DefaultEpollIoRegistration.handle(EpollIoHandler.java:349)
+2026-12-16T19:49:33.319471482Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler.processReady(EpollIoHandler.java:548)
+2026-12-16T19:49:33.319477273Z 	at io.grpc.netty.shaded.io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:491)
+2026-12-16T19:49:33.319481629Z 	at io.grpc.netty.shaded.io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+2026-12-16T19:49:33.319484916Z 	at io.grpc.netty.shaded.io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+2026-12-16T19:49:33.319488365Z 	at io.grpc.netty.shaded.io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1204)
+2026-12-16T19:49:33.319492927Z 	at io.grpc.netty.shaded.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+2026-12-16T19:49:33.319496511Z 	at io.grpc.netty.shaded.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+2026-12-16T19:49:33.319500044Z 	at java.base/java.lang.Thread.run(Unknown Source)
+2026-12-16T19:49:33.319503230Z 

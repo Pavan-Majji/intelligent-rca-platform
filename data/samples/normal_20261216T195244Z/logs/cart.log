@@ -1,0 +1,738 @@
+2026-12-16T19:42:44.917465606Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:42:44.917525141Z       GetCartAsync called with userId=b71862e8-f558-4337-9dfc-7ecd0bf8d90b
+2026-12-16T19:42:44.923795917Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:42:44.923836537Z       GetCartAsync called with userId=b71862e8-f558-4337-9dfc-7ecd0bf8d90b
+2026-12-16T19:42:45.175245127Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:42:45.175297749Z       GetCartAsync called with userId=b71862e8-f558-4337-9dfc-7ecd0bf8d90b
+2026-12-16T19:42:51.464722258Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:42:51.464784662Z       GetCartAsync called with userId=bea310ae-4dab-431d-8830-df1020111f4f
+2026-12-16T19:42:51.522027260Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:42:51.522359686Z       GetCartAsync called with userId=bea310ae-4dab-431d-8830-df1020111f4f
+2026-12-16T19:42:52.193542876Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:42:52.193595854Z       GetCartAsync called with userId=bea310ae-4dab-431d-8830-df1020111f4f
+2026-12-16T19:42:57.921692139Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:42:57.921748637Z       GetCartAsync called with userId=c1ba2ec6-6771-4478-afd6-fc8c014752d4
+2026-12-16T19:42:57.965426793Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:42:57.965498142Z       GetCartAsync called with userId=c1ba2ec6-6771-4478-afd6-fc8c014752d4
+2026-12-16T19:42:59.530355971Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:42:59.530420227Z       GetCartAsync called with userId=ca66e604-f988-11f1-86e1-a678f3e40497
+2026-12-16T19:43:08.253982467Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:43:08.254044991Z       AddItemAsync called with userId=e25e3794-f988-11f1-86e1-a678f3e40497, productId=1YMWWN1N4O, quantity=2
+2026-12-16T19:43:08.285220528Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:08.285280817Z       GetCartAsync called with userId=e25e3794-f988-11f1-86e1-a678f3e40497
+2026-12-16T19:43:09.790985427Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:43:09.791041158Z       AddItemAsync called with userId=e7aa36f8-f988-11f1-86e1-a678f3e40497, productId=1YMWWN1N4O, quantity=2
+2026-12-16T19:43:09.799689914Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:09.799743465Z       GetCartAsync called with userId=e7aa36f8-f988-11f1-86e1-a678f3e40497
+2026-12-16T19:43:11.891526479Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:43:11.891584343Z       AddItemAsync called with userId=e25e3794-f988-11f1-86e1-a678f3e40497, productId=OLJCESPC7Z, quantity=3
+2026-12-16T19:43:11.902931362Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:11.902993138Z       GetCartAsync called with userId=e25e3794-f988-11f1-86e1-a678f3e40497
+2026-12-16T19:43:11.912016404Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:43:11.912109339Z       AddItemAsync called with userId=e7aa36f8-f988-11f1-86e1-a678f3e40497, productId=9SIQT8TOJO, quantity=1
+2026-12-16T19:43:11.922386565Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:11.922437950Z       GetCartAsync called with userId=e7aa36f8-f988-11f1-86e1-a678f3e40497
+2026-12-16T19:43:11.965352922Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:43:11.965404022Z       AddItemAsync called with userId=e25e3794-f988-11f1-86e1-a678f3e40497, productId=6E92ZMYYFZ, quantity=2
+2026-12-16T19:43:11.975524837Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:11.975573167Z       GetCartAsync called with userId=e25e3794-f988-11f1-86e1-a678f3e40497
+2026-12-16T19:43:12.626812033Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:43:12.626861889Z       AddItemAsync called with userId=e25e3794-f988-11f1-86e1-a678f3e40497, productId=L9ECAV7KIM, quantity=5
+2026-12-16T19:43:12.657672453Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:12.657723251Z       GetCartAsync called with userId=e25e3794-f988-11f1-86e1-a678f3e40497
+2026-12-16T19:43:15.172298254Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:15.177409766Z       GetCartAsync called with userId=7b00611b-b3a3-47ab-949a-428dba680a3a
+2026-12-16T19:43:15.228607016Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:15.228723591Z       GetCartAsync called with userId=7b00611b-b3a3-47ab-949a-428dba680a3a
+2026-12-16T19:43:15.399102555Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:15.399161364Z       GetCartAsync called with userId=7b00611b-b3a3-47ab-949a-428dba680a3a
+2026-12-16T19:43:18.970464361Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:18.970521339Z       GetCartAsync called with userId=
+2026-12-16T19:43:22.205689271Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:22.205743934Z       GetCartAsync called with userId=716a959d-391b-4ce0-b343-5571541c5acc
+2026-12-16T19:43:22.241698603Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:22.241764156Z       GetCartAsync called with userId=716a959d-391b-4ce0-b343-5571541c5acc
+2026-12-16T19:43:22.504159234Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:22.504208618Z       GetCartAsync called with userId=716a959d-391b-4ce0-b343-5571541c5acc
+2026-12-16T19:43:28.569771480Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:28.569828013Z       GetCartAsync called with userId=562bd874-3dfd-4959-ac36-66b3ef8cfdfb
+2026-12-16T19:43:28.589389822Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:28.589436576Z       GetCartAsync called with userId=562bd874-3dfd-4959-ac36-66b3ef8cfdfb
+2026-12-16T19:43:43.747176854Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:43:43.747262458Z       AddItemAsync called with userId=f88a50a2-f988-11f1-86e1-a678f3e40497, productId=6E92ZMYYFZ, quantity=2
+2026-12-16T19:43:43.786127189Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:43.786179943Z       GetCartAsync called with userId=f88a50a2-f988-11f1-86e1-a678f3e40497
+2026-12-16T19:43:46.302974824Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:46.303031602Z       GetCartAsync called with userId=2f443493-6058-4512-a813-dc6a192034c3
+2026-12-16T19:43:46.370642201Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:46.370745315Z       GetCartAsync called with userId=2f443493-6058-4512-a813-dc6a192034c3
+2026-12-16T19:43:46.624971724Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:46.625201043Z       GetCartAsync called with userId=2f443493-6058-4512-a813-dc6a192034c3
+2026-12-16T19:43:48.319301043Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:48.319368578Z       GetCartAsync called with userId=e7aa36f8-f988-11f1-86e1-a678f3e40497
+2026-12-16T19:43:51.052644826Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:43:51.052698616Z       AddItemAsync called with userId=f88a50a2-f988-11f1-86e1-a678f3e40497, productId=OLJCESPC7Z, quantity=5
+2026-12-16T19:43:51.063237702Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:51.063291381Z       GetCartAsync called with userId=f88a50a2-f988-11f1-86e1-a678f3e40497
+2026-12-16T19:43:52.205487168Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:52.205538806Z       GetCartAsync called with userId=
+2026-12-16T19:43:52.642130791Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:52.642211860Z       GetCartAsync called with userId=a72bd19a-4816-4e3d-be9d-4de4077d2b56
+2026-12-16T19:43:52.769765004Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:52.769814671Z       GetCartAsync called with userId=a72bd19a-4816-4e3d-be9d-4de4077d2b56
+2026-12-16T19:43:53.054768100Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:53.054820917Z       GetCartAsync called with userId=a72bd19a-4816-4e3d-be9d-4de4077d2b56
+2026-12-16T19:43:59.009985934Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:59.010040069Z       GetCartAsync called with userId=39c47c15-3ef7-4218-81d5-13c188f82cf3
+2026-12-16T19:43:59.076864851Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:59.076923068Z       GetCartAsync called with userId=39c47c15-3ef7-4218-81d5-13c188f82cf3
+2026-12-16T19:43:59.299174799Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:59.299255205Z       GetCartAsync called with userId=39c47c15-3ef7-4218-81d5-13c188f82cf3
+2026-12-16T19:43:59.632660687Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:43:59.632732101Z       AddItemAsync called with userId=0997af84-f989-11f1-86e1-a678f3e40497, productId=HQTGWGPNH4, quantity=10
+2026-12-16T19:43:59.645789966Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:43:59.645842015Z       GetCartAsync called with userId=0997af84-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:44:05.176136001Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:05.176201149Z       GetCartAsync called with userId=0f6e7ef1-d8b0-4d47-882b-173a10b6a3d1
+2026-12-16T19:44:05.222460671Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:05.222510979Z       GetCartAsync called with userId=0f6e7ef1-d8b0-4d47-882b-173a10b6a3d1
+2026-12-16T19:44:05.507122444Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:05.507170217Z       GetCartAsync called with userId=0f6e7ef1-d8b0-4d47-882b-173a10b6a3d1
+2026-12-16T19:44:11.482355516Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:11.482413468Z       GetCartAsync called with userId=b05e6e94-c6f8-4b61-9da9-fd26c604bd87
+2026-12-16T19:44:11.608111726Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:11.608138303Z       GetCartAsync called with userId=b05e6e94-c6f8-4b61-9da9-fd26c604bd87
+2026-12-16T19:44:12.946580004Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:12.946631542Z       GetCartAsync called with userId=e25e3794-f988-11f1-86e1-a678f3e40497
+2026-12-16T19:44:18.855144329Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:18.855214694Z       GetCartAsync called with userId=
+2026-12-16T19:44:22.090994306Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:44:22.091047462Z       AddItemAsync called with userId=129fb3c4-f989-11f1-86e1-a678f3e40497, productId=6E92ZMYYFZ, quantity=5
+2026-12-16T19:44:22.107897234Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:22.108303348Z       GetCartAsync called with userId=129fb3c4-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:44:23.814580008Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:44:23.814742286Z       AddItemAsync called with userId=160d6a7e-f989-11f1-86e1-a678f3e40497, productId=66VCHSJNUP, quantity=3
+2026-12-16T19:44:23.837086697Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:23.837134632Z       GetCartAsync called with userId=160d6a7e-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:44:25.004243725Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:44:25.004295151Z       AddItemAsync called with userId=160d6a7e-f989-11f1-86e1-a678f3e40497, productId=0PUK6V6EV0, quantity=4
+2026-12-16T19:44:25.014059244Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:25.014108586Z       GetCartAsync called with userId=160d6a7e-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:44:28.297054373Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:28.297125067Z       GetCartAsync called with userId=50f6228f-b0bd-411b-9718-d183cf36674d
+2026-12-16T19:44:28.423056133Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:28.423110247Z       GetCartAsync called with userId=50f6228f-b0bd-411b-9718-d183cf36674d
+2026-12-16T19:44:38.707814632Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:44:38.707897526Z       AddItemAsync called with userId=50f6228f-b0bd-411b-9718-d183cf36674d, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:44:38.732970736Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:38.733018526Z       GetCartAsync called with userId=50f6228f-b0bd-411b-9718-d183cf36674d
+2026-12-16T19:44:38.793773368Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:38.793823322Z       GetCartAsync called with userId=50f6228f-b0bd-411b-9718-d183cf36674d
+2026-12-16T19:44:44.136920448Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:44.136972722Z       GetCartAsync called with userId=68469543-d04e-41f4-a531-1ef96e2b5a9b
+2026-12-16T19:44:44.158357282Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:44.158413124Z       GetCartAsync called with userId=68469543-d04e-41f4-a531-1ef96e2b5a9b
+2026-12-16T19:44:44.286319883Z info: Grpc.AspNetCore.Server.ServerCallHandler[28]
+2026-12-16T19:44:44.286369686Z       Service method 'GetCart' canceled.
+2026-12-16T19:44:44.286377837Z       System.Threading.Tasks.TaskCanceledException: The request was aborted
+2026-12-16T19:44:44.286383209Z        ---> Microsoft.AspNetCore.Connections.ConnectionAbortedException: Reading the request body timed out due to data arriving too slowly. See MinRequestBodyDataRate.
+2026-12-16T19:44:44.286388803Z          at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+2026-12-16T19:44:44.286414756Z          at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http2.Http2MessageBody.ReadAsync(CancellationToken cancellationToken)
+2026-12-16T19:44:44.286421427Z          --- End of inner exception stack trace ---
+2026-12-16T19:44:44.286425867Z          at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http2.Http2MessageBody.ReadAsync(CancellationToken cancellationToken)
+2026-12-16T19:44:44.286430541Z          at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+2026-12-16T19:44:44.286435701Z          at Grpc.AspNetCore.Server.Internal.PipeExtensions.ReadSingleMessageAsync[T](PipeReader input, HttpContextServerCallContext serverCallContext, Func`2 deserializer)
+2026-12-16T19:44:44.286440318Z          at Grpc.AspNetCore.Server.Internal.CallHandlers.UnaryServerCallHandler`3.HandleCallAsyncCore(HttpContext httpContext, HttpContextServerCallContext serverCallContext)
+2026-12-16T19:44:44.286445029Z          at Grpc.AspNetCore.Server.Internal.CallHandlers.ServerCallHandlerBase`3.<HandleCallAsync>g__AwaitHandleCall|8_0(HttpContextServerCallContext serverCallContext, Method`2 method, Task handleCall)
+2026-12-16T19:44:44.293331790Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:44.293380659Z       GetCartAsync called with userId=68469543-d04e-41f4-a531-1ef96e2b5a9b
+2026-12-16T19:44:47.998882462Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:47.998952556Z       GetCartAsync called with userId=
+2026-12-16T19:44:50.206715551Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:50.206778988Z       GetCartAsync called with userId=81d71a3b-2af0-4165-a9c6-6d774e5de97f
+2026-12-16T19:44:50.292446399Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:50.292483974Z       GetCartAsync called with userId=81d71a3b-2af0-4165-a9c6-6d774e5de97f
+2026-12-16T19:44:50.492984437Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:50.493037969Z       GetCartAsync called with userId=81d71a3b-2af0-4165-a9c6-6d774e5de97f
+2026-12-16T19:44:52.321862965Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:52.321914735Z       GetCartAsync called with userId=
+2026-12-16T19:44:55.543635262Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:55.543691140Z       GetCartAsync called with userId=793239b4-e5c6-4345-ab57-5b7286d7c95b
+2026-12-16T19:44:55.564202412Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:55.564250107Z       GetCartAsync called with userId=793239b4-e5c6-4345-ab57-5b7286d7c95b
+2026-12-16T19:44:57.440671249Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:44:57.440761031Z       AddItemAsync called with userId=793239b4-e5c6-4345-ab57-5b7286d7c95b, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:44:57.463864030Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:57.463911798Z       GetCartAsync called with userId=793239b4-e5c6-4345-ab57-5b7286d7c95b
+2026-12-16T19:44:57.620776338Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:57.620825092Z       GetCartAsync called with userId=793239b4-e5c6-4345-ab57-5b7286d7c95b
+2026-12-16T19:44:59.488942792Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:44:59.489355709Z       GetCartAsync called with userId=
+2026-12-16T19:45:02.916577455Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:02.916672990Z       GetCartAsync called with userId=129fb3c4-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:45:02.919971359Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:02.920025543Z       GetCartAsync called with userId=160d6a7e-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:45:04.230897550Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:04.230957734Z       GetCartAsync called with userId=e8848fbe-40eb-4fe0-ae81-5f02e8ca8afe
+2026-12-16T19:45:04.303612860Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:04.303670520Z       GetCartAsync called with userId=e8848fbe-40eb-4fe0-ae81-5f02e8ca8afe
+2026-12-16T19:45:08.349459860Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:45:08.349512303Z       AddItemAsync called with userId=e8848fbe-40eb-4fe0-ae81-5f02e8ca8afe, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:45:08.361493034Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:08.361543835Z       GetCartAsync called with userId=e8848fbe-40eb-4fe0-ae81-5f02e8ca8afe
+2026-12-16T19:45:08.453331760Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:08.453591120Z       GetCartAsync called with userId=e8848fbe-40eb-4fe0-ae81-5f02e8ca8afe
+2026-12-16T19:45:08.514904284Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:08.514961236Z       GetCartAsync called with userId=
+2026-12-16T19:45:13.538588282Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:45:13.538645328Z       AddItemAsync called with userId=33b8aeee-f989-11f1-86e1-a678f3e40497, productId=L9ECAV7KIM, quantity=10
+2026-12-16T19:45:13.573723366Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:13.573773102Z       GetCartAsync called with userId=33b8aeee-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:45:14.855800821Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:14.855857205Z       GetCartAsync called with userId=0997af84-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:45:14.890483500Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:14.890643101Z       GetCartAsync called with userId=6c7f68b4-c77d-4b3a-9c81-1288b6ff5825
+2026-12-16T19:45:14.948514442Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:14.948733822Z       GetCartAsync called with userId=6c7f68b4-c77d-4b3a-9c81-1288b6ff5825
+2026-12-16T19:45:21.961189011Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:45:21.961277399Z       AddItemAsync called with userId=3a552318-f989-11f1-86e1-a678f3e40497, productId=2ZYFJ3GM2N, quantity=2
+2026-12-16T19:45:21.979898121Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:21.979950347Z       GetCartAsync called with userId=3a552318-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:45:23.706528253Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:45:23.707015495Z       AddItemAsync called with userId=6c7f68b4-c77d-4b3a-9c81-1288b6ff5825, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:45:23.718482859Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:23.718558751Z       GetCartAsync called with userId=6c7f68b4-c77d-4b3a-9c81-1288b6ff5825
+2026-12-16T19:45:23.865050613Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:23.865134233Z       GetCartAsync called with userId=6c7f68b4-c77d-4b3a-9c81-1288b6ff5825
+2026-12-16T19:45:29.723485998Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:29.723544339Z       GetCartAsync called with userId=5948a3a1-17df-4735-865c-a738b0ae5693
+2026-12-16T19:45:29.804514601Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:29.804565061Z       GetCartAsync called with userId=5948a3a1-17df-4735-865c-a738b0ae5693
+2026-12-16T19:45:30.018565585Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:30.019081600Z       GetCartAsync called with userId=5948a3a1-17df-4735-865c-a738b0ae5693
+2026-12-16T19:45:35.888083101Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:35.888137592Z       GetCartAsync called with userId=f796d444-6ef3-49c1-8f1a-220fb2af3074
+2026-12-16T19:45:35.916419406Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:35.916477599Z       GetCartAsync called with userId=f796d444-6ef3-49c1-8f1a-220fb2af3074
+2026-12-16T19:45:36.122173890Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:36.122233900Z       GetCartAsync called with userId=f796d444-6ef3-49c1-8f1a-220fb2af3074
+2026-12-16T19:45:42.880029598Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:42.880086845Z       GetCartAsync called with userId=5f0708bf-2497-4b2a-b11a-f5dc6b778bbb
+2026-12-16T19:45:43.000708214Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:45:43.000764928Z       GetCartAsync called with userId=5f0708bf-2497-4b2a-b11a-f5dc6b778bbb
+2026-12-16T19:46:00.350952450Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:46:00.351015330Z       AddItemAsync called with userId=5f0708bf-2497-4b2a-b11a-f5dc6b778bbb, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:46:00.370396157Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:00.370461401Z       GetCartAsync called with userId=5f0708bf-2497-4b2a-b11a-f5dc6b778bbb
+2026-12-16T19:46:00.484028843Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:00.484104690Z       GetCartAsync called with userId=5f0708bf-2497-4b2a-b11a-f5dc6b778bbb
+2026-12-16T19:46:06.123362123Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:06.123425634Z       GetCartAsync called with userId=b211069d-3cce-4be2-a48c-03a96e0c1839
+2026-12-16T19:46:06.199454304Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:06.199507196Z       GetCartAsync called with userId=b211069d-3cce-4be2-a48c-03a96e0c1839
+2026-12-16T19:46:06.383202535Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:06.383266986Z       GetCartAsync called with userId=b211069d-3cce-4be2-a48c-03a96e0c1839
+2026-12-16T19:46:08.692555748Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:46:08.692606201Z       AddItemAsync called with userId=55a1830a-f989-11f1-86e1-a678f3e40497, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:46:08.708631915Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:08.708683363Z       GetCartAsync called with userId=55a1830a-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:46:10.781250115Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:10.781305160Z       GetCartAsync called with userId=
+2026-12-16T19:46:11.214816413Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:11.215860810Z       GetCartAsync called with userId=1ced134f-6c69-4afb-a037-1fe5c29ffdd0
+2026-12-16T19:46:11.266186897Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:11.266241904Z       GetCartAsync called with userId=1ced134f-6c69-4afb-a037-1fe5c29ffdd0
+2026-12-16T19:46:11.773097327Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:11.773151603Z       GetCartAsync called with userId=1ced134f-6c69-4afb-a037-1fe5c29ffdd0
+2026-12-16T19:46:15.647637037Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:46:15.647691312Z       AddItemAsync called with userId=5ab970aa-f989-11f1-86e1-a678f3e40497, productId=LS4PSXUNUM, quantity=4
+2026-12-16T19:46:15.658755177Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:15.658810557Z       GetCartAsync called with userId=5ab970aa-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:46:16.597462887Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:16.597514832Z       GetCartAsync called with userId=bf7d2424-1109-4d17-91f1-7fec7d9b47a6
+2026-12-16T19:46:16.630142882Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:16.630193920Z       GetCartAsync called with userId=bf7d2424-1109-4d17-91f1-7fec7d9b47a6
+2026-12-16T19:46:16.777779438Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:16.777826650Z       GetCartAsync called with userId=bf7d2424-1109-4d17-91f1-7fec7d9b47a6
+2026-12-16T19:46:23.038926444Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:23.038973034Z       GetCartAsync called with userId=a5757467-5a48-45a6-92a7-29f886ce9257
+2026-12-16T19:46:23.067737717Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:23.067784556Z       GetCartAsync called with userId=a5757467-5a48-45a6-92a7-29f886ce9257
+2026-12-16T19:46:23.134012380Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:23.134058740Z       GetCartAsync called with userId=a5757467-5a48-45a6-92a7-29f886ce9257
+2026-12-16T19:46:29.993723480Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:29.993778316Z       GetCartAsync called with userId=2d0cc6d5-fb72-4794-a5fd-b510522fe90d
+2026-12-16T19:46:30.103325273Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:30.103381710Z       GetCartAsync called with userId=2d0cc6d5-fb72-4794-a5fd-b510522fe90d
+2026-12-16T19:46:32.933459709Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:46:32.933518447Z       AddItemAsync called with userId=5c4933e2-f989-11f1-86e1-a678f3e40497, productId=LS4PSXUNUM, quantity=1
+2026-12-16T19:46:32.989342569Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:32.990493917Z       GetCartAsync called with userId=5c4933e2-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:46:39.845359213Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:46:39.845415147Z       AddItemAsync called with userId=2d0cc6d5-fb72-4794-a5fd-b510522fe90d, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:46:39.857115663Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:39.857161675Z       GetCartAsync called with userId=2d0cc6d5-fb72-4794-a5fd-b510522fe90d
+2026-12-16T19:46:39.952276408Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:39.952339387Z       GetCartAsync called with userId=2d0cc6d5-fb72-4794-a5fd-b510522fe90d
+2026-12-16T19:46:46.433820206Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:46.433878292Z       GetCartAsync called with userId=002a98da-b032-47e8-91be-370d81042ac5
+2026-12-16T19:46:46.485267492Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:46.485322576Z       GetCartAsync called with userId=002a98da-b032-47e8-91be-370d81042ac5
+2026-12-16T19:46:50.256867871Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:46:50.256934648Z       AddItemAsync called with userId=6bf2757e-f989-11f1-86e1-a678f3e40497, productId=66VCHSJNUP, quantity=4
+2026-12-16T19:46:50.268721338Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:46:50.268774229Z       GetCartAsync called with userId=6bf2757e-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:47:03.081488143Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:03.081555798Z       GetCartAsync called with userId=5ab970aa-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:47:03.409303680Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:47:03.409364802Z       AddItemAsync called with userId=002a98da-b032-47e8-91be-370d81042ac5, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:47:03.423662955Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:03.423711273Z       GetCartAsync called with userId=002a98da-b032-47e8-91be-370d81042ac5
+2026-12-16T19:47:03.616111197Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:03.616172156Z       GetCartAsync called with userId=002a98da-b032-47e8-91be-370d81042ac5
+2026-12-16T19:47:08.621678805Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:08.621747274Z       GetCartAsync called with userId=33f1dc39-572a-4ed7-a181-b95b9be4611e
+2026-12-16T19:47:08.684739266Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:08.684799143Z       GetCartAsync called with userId=33f1dc39-572a-4ed7-a181-b95b9be4611e
+2026-12-16T19:47:14.084002123Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:47:14.084087306Z       AddItemAsync called with userId=33f1dc39-572a-4ed7-a181-b95b9be4611e, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:47:14.099916889Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:14.099978898Z       GetCartAsync called with userId=33f1dc39-572a-4ed7-a181-b95b9be4611e
+2026-12-16T19:47:14.254972258Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:14.255028750Z       GetCartAsync called with userId=33f1dc39-572a-4ed7-a181-b95b9be4611e
+2026-12-16T19:47:20.144374403Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:20.144440463Z       GetCartAsync called with userId=d6c799ce-119c-4962-aacd-dad493efafa6
+2026-12-16T19:47:20.150232622Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:20.150289499Z       GetCartAsync called with userId=d6c799ce-119c-4962-aacd-dad493efafa6
+2026-12-16T19:47:20.285829226Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:20.285877392Z       GetCartAsync called with userId=d6c799ce-119c-4962-aacd-dad493efafa6
+2026-12-16T19:47:21.361301283Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:21.361372482Z       GetCartAsync called with userId=
+2026-12-16T19:47:22.515005283Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:47:22.515054677Z       AddItemAsync called with userId=7febb34c-f989-11f1-86e1-a678f3e40497, productId=L9ECAV7KIM, quantity=2
+2026-12-16T19:47:22.529823829Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:22.529884231Z       GetCartAsync called with userId=7febb34c-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:47:22.604526837Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:22.604586455Z       GetCartAsync called with userId=5c4933e2-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:47:22.657568211Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:22.657713128Z       GetCartAsync called with userId=6bf2757e-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:47:24.032153771Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:47:24.032244614Z       AddItemAsync called with userId=7febb34c-f989-11f1-86e1-a678f3e40497, productId=OLJCESPC7Z, quantity=3
+2026-12-16T19:47:24.069782406Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:24.069836871Z       GetCartAsync called with userId=7febb34c-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:47:24.782718520Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:47:24.782771609Z       AddItemAsync called with userId=7febb34c-f989-11f1-86e1-a678f3e40497, productId=6E92ZMYYFZ, quantity=1
+2026-12-16T19:47:24.839417069Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:24.839955326Z       GetCartAsync called with userId=7febb34c-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:47:26.189808033Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:26.189905298Z       GetCartAsync called with userId=d2e3c129-b867-4ebe-a54d-a8dcc866787b
+2026-12-16T19:47:26.243598985Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:26.243656015Z       GetCartAsync called with userId=d2e3c129-b867-4ebe-a54d-a8dcc866787b
+2026-12-16T19:47:28.261513684Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:47:28.261572938Z       AddItemAsync called with userId=7febb34c-f989-11f1-86e1-a678f3e40497, productId=66VCHSJNUP, quantity=2
+2026-12-16T19:47:28.289213374Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:28.294814206Z       GetCartAsync called with userId=7febb34c-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:47:29.820563488Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:47:29.820615353Z       AddItemAsync called with userId=d2e3c129-b867-4ebe-a54d-a8dcc866787b, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:47:29.833941906Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:29.833998961Z       GetCartAsync called with userId=d2e3c129-b867-4ebe-a54d-a8dcc866787b
+2026-12-16T19:47:29.898198909Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:29.898250395Z       GetCartAsync called with userId=d2e3c129-b867-4ebe-a54d-a8dcc866787b
+2026-12-16T19:47:30.560017149Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:30.560271211Z       GetCartAsync called with userId=
+2026-12-16T19:47:36.112259531Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:36.112317853Z       GetCartAsync called with userId=849aa8dc-b7a4-4b49-88a8-5a1b7d3308e5
+2026-12-16T19:47:36.140659661Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:36.140711496Z       GetCartAsync called with userId=849aa8dc-b7a4-4b49-88a8-5a1b7d3308e5
+2026-12-16T19:47:36.340319333Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:36.340374412Z       GetCartAsync called with userId=849aa8dc-b7a4-4b49-88a8-5a1b7d3308e5
+2026-12-16T19:47:39.336710215Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:47:39.346892601Z       AddItemAsync called with userId=884d99f6-f989-11f1-86e1-a678f3e40497, productId=LS4PSXUNUM, quantity=1
+2026-12-16T19:47:39.385289160Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:39.385463625Z       GetCartAsync called with userId=884d99f6-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:47:42.281120202Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:42.281232390Z       GetCartAsync called with userId=c6a1feb0-ea47-4d0b-9a14-ffbfddb9c575
+2026-12-16T19:47:42.317011651Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:42.317063071Z       GetCartAsync called with userId=c6a1feb0-ea47-4d0b-9a14-ffbfddb9c575
+2026-12-16T19:47:42.595412188Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:42.595472661Z       GetCartAsync called with userId=c6a1feb0-ea47-4d0b-9a14-ffbfddb9c575
+2026-12-16T19:47:48.708917670Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:48.708973779Z       GetCartAsync called with userId=9319cdc9-fded-426f-87eb-a6ba887be040
+2026-12-16T19:47:48.754370135Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:48.754464277Z       GetCartAsync called with userId=9319cdc9-fded-426f-87eb-a6ba887be040
+2026-12-16T19:47:49.273335287Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:49.273389324Z       GetCartAsync called with userId=
+2026-12-16T19:47:50.423778448Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:47:50.423827606Z       AddItemAsync called with userId=9319cdc9-fded-426f-87eb-a6ba887be040, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:47:50.439920785Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:50.439975342Z       GetCartAsync called with userId=9319cdc9-fded-426f-87eb-a6ba887be040
+2026-12-16T19:47:50.497324623Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:50.497366935Z       GetCartAsync called with userId=9319cdc9-fded-426f-87eb-a6ba887be040
+2026-12-16T19:47:53.229554886Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:53.229614235Z       GetCartAsync called with userId=
+2026-12-16T19:47:56.690576903Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:56.690637174Z       GetCartAsync called with userId=64b693db-5dee-4d4f-b0ee-e2729a3f6493
+2026-12-16T19:47:56.760299652Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:56.760761612Z       GetCartAsync called with userId=64b693db-5dee-4d4f-b0ee-e2729a3f6493
+2026-12-16T19:47:56.960239898Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:47:56.960288612Z       GetCartAsync called with userId=64b693db-5dee-4d4f-b0ee-e2729a3f6493
+2026-12-16T19:48:03.181184935Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:03.181238533Z       GetCartAsync called with userId=62e0b168-6912-4f6c-9e97-07509fe9eda4
+2026-12-16T19:48:03.207056107Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:03.207114340Z       GetCartAsync called with userId=62e0b168-6912-4f6c-9e97-07509fe9eda4
+2026-12-16T19:48:05.668876434Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:05.668922251Z       GetCartAsync called with userId=7febb34c-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:48:05.940376429Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:48:05.940437528Z       AddItemAsync called with userId=968a8db2-f989-11f1-86e1-a678f3e40497, productId=OLJCESPC7Z, quantity=5
+2026-12-16T19:48:05.952966581Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:05.953018659Z       GetCartAsync called with userId=968a8db2-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:48:08.717545580Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:48:08.717602458Z       AddItemAsync called with userId=968a8db2-f989-11f1-86e1-a678f3e40497, productId=OLJCESPC7Z, quantity=4
+2026-12-16T19:48:08.754516723Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:08.754562121Z       GetCartAsync called with userId=968a8db2-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:48:16.054709481Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:48:16.054820427Z       AddItemAsync called with userId=968a8db2-f989-11f1-86e1-a678f3e40497, productId=0PUK6V6EV0, quantity=1
+2026-12-16T19:48:16.073214199Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:16.073270228Z       GetCartAsync called with userId=968a8db2-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:48:16.605994008Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:48:16.606072502Z       AddItemAsync called with userId=a18bf660-f989-11f1-86e1-a678f3e40497, productId=L9ECAV7KIM, quantity=3
+2026-12-16T19:48:16.642738924Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:16.642766796Z       GetCartAsync called with userId=a18bf660-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:48:16.951946745Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:48:16.952005003Z       AddItemAsync called with userId=62e0b168-6912-4f6c-9e97-07509fe9eda4, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:48:16.973173404Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:16.973339999Z       GetCartAsync called with userId=62e0b168-6912-4f6c-9e97-07509fe9eda4
+2026-12-16T19:48:17.066921279Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:17.066973054Z       GetCartAsync called with userId=62e0b168-6912-4f6c-9e97-07509fe9eda4
+2026-12-16T19:48:21.597675871Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:48:21.597726644Z       AddItemAsync called with userId=a18bf660-f989-11f1-86e1-a678f3e40497, productId=HQTGWGPNH4, quantity=5
+2026-12-16T19:48:21.643196547Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:48:21.643255447Z       AddItemAsync called with userId=a5b7379a-f989-11f1-86e1-a678f3e40497, productId=6E92ZMYYFZ, quantity=4
+2026-12-16T19:48:21.706166794Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:21.706211861Z       GetCartAsync called with userId=a18bf660-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:48:21.723600465Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:21.723656527Z       GetCartAsync called with userId=a5b7379a-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:48:21.939650750Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:48:21.939719967Z       AddItemAsync called with userId=a18bf660-f989-11f1-86e1-a678f3e40497, productId=L9ECAV7KIM, quantity=4
+2026-12-16T19:48:21.965889162Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:21.965951780Z       GetCartAsync called with userId=a18bf660-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:48:22.858325495Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:22.858380477Z       GetCartAsync called with userId=4417b5b0-416f-4cca-96a0-21264e69b300
+2026-12-16T19:48:22.915166681Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:22.915221946Z       GetCartAsync called with userId=4417b5b0-416f-4cca-96a0-21264e69b300
+2026-12-16T19:48:23.292472609Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:23.294959157Z       GetCartAsync called with userId=4417b5b0-416f-4cca-96a0-21264e69b300
+2026-12-16T19:48:30.465176841Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:30.465229693Z       GetCartAsync called with userId=34b7c9b8-59d0-4893-8aa8-944aa872ecf7
+2026-12-16T19:48:30.484183025Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:30.484235565Z       GetCartAsync called with userId=34b7c9b8-59d0-4893-8aa8-944aa872ecf7
+2026-12-16T19:48:30.635192219Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:30.635244525Z       GetCartAsync called with userId=34b7c9b8-59d0-4893-8aa8-944aa872ecf7
+2026-12-16T19:48:35.948719629Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:35.948795002Z       GetCartAsync called with userId=bdd33c5c-a749-4357-99fb-4baa2fc19212
+2026-12-16T19:48:36.014225978Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:36.014281669Z       GetCartAsync called with userId=bdd33c5c-a749-4357-99fb-4baa2fc19212
+2026-12-16T19:48:38.847755527Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:38.847806630Z       GetCartAsync called with userId=
+2026-12-16T19:48:44.286922594Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:48:44.286978831Z       AddItemAsync called with userId=bdd33c5c-a749-4357-99fb-4baa2fc19212, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:48:44.305191645Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:44.307275392Z       GetCartAsync called with userId=bdd33c5c-a749-4357-99fb-4baa2fc19212
+2026-12-16T19:48:44.418947794Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:44.419007251Z       GetCartAsync called with userId=bdd33c5c-a749-4357-99fb-4baa2fc19212
+2026-12-16T19:48:48.752941121Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:48.753050902Z       GetCartAsync called with userId=a5b7379a-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:48:50.730004430Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:50.730067258Z       GetCartAsync called with userId=723930a3-36a1-4587-944d-b28a52480169
+2026-12-16T19:48:50.849907353Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:50.849963257Z       GetCartAsync called with userId=723930a3-36a1-4587-944d-b28a52480169
+2026-12-16T19:48:53.306981456Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:53.307030935Z       GetCartAsync called with userId=a18bf660-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:48:55.379789548Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:48:55.379845867Z       AddItemAsync called with userId=b7456f18-f989-11f1-86e1-a678f3e40497, productId=OLJCESPC7Z, quantity=10
+2026-12-16T19:48:55.429703722Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:55.429790317Z       GetCartAsync called with userId=b7456f18-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:48:56.230941498Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:48:56.231026880Z       GetCartAsync called with userId=
+2026-12-16T19:49:00.044855026Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:49:00.045856606Z       AddItemAsync called with userId=b7456f18-f989-11f1-86e1-a678f3e40497, productId=OLJCESPC7Z, quantity=10
+2026-12-16T19:49:00.067363860Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:00.067440687Z       GetCartAsync called with userId=b7456f18-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:49:00.291792136Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:49:00.291847844Z       AddItemAsync called with userId=b7456f18-f989-11f1-86e1-a678f3e40497, productId=OLJCESPC7Z, quantity=2
+2026-12-16T19:49:00.317103890Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:00.317154941Z       GetCartAsync called with userId=b7456f18-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:49:00.438734293Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:49:00.438803158Z       AddItemAsync called with userId=b7456f18-f989-11f1-86e1-a678f3e40497, productId=LS4PSXUNUM, quantity=1
+2026-12-16T19:49:00.457281440Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:00.457330545Z       GetCartAsync called with userId=b7456f18-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:49:01.816594299Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:01.816650146Z       GetCartAsync called with userId=968a8db2-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:49:01.939748092Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:49:01.939822562Z       AddItemAsync called with userId=723930a3-36a1-4587-944d-b28a52480169, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:49:01.962555868Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:01.962611861Z       GetCartAsync called with userId=723930a3-36a1-4587-944d-b28a52480169
+2026-12-16T19:49:02.067165148Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:02.067216068Z       GetCartAsync called with userId=723930a3-36a1-4587-944d-b28a52480169
+2026-12-16T19:49:07.642274736Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:07.642335832Z       GetCartAsync called with userId=762d0775-42af-46bf-92a0-d8e434074857
+2026-12-16T19:49:07.692923187Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:07.692971312Z       GetCartAsync called with userId=762d0775-42af-46bf-92a0-d8e434074857
+2026-12-16T19:49:09.667445945Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:49:09.667510722Z       AddItemAsync called with userId=bee708d0-f989-11f1-86e1-a678f3e40497, productId=6E92ZMYYFZ, quantity=10
+2026-12-16T19:49:09.692187634Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:09.692243134Z       GetCartAsync called with userId=bee708d0-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:49:13.858429114Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:49:13.858492277Z       AddItemAsync called with userId=762d0775-42af-46bf-92a0-d8e434074857, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:49:13.875765227Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:13.875814004Z       GetCartAsync called with userId=762d0775-42af-46bf-92a0-d8e434074857
+2026-12-16T19:49:13.950822287Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:13.950874069Z       GetCartAsync called with userId=762d0775-42af-46bf-92a0-d8e434074857
+2026-12-16T19:49:16.449221051Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:16.449275615Z       GetCartAsync called with userId=
+2026-12-16T19:49:20.577199864Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:20.577250312Z       GetCartAsync called with userId=bd41db55-d6ea-45c5-95ce-c279e79e6633
+2026-12-16T19:49:20.619803301Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:20.619832027Z       GetCartAsync called with userId=bd41db55-d6ea-45c5-95ce-c279e79e6633
+2026-12-16T19:49:23.708083633Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:49:23.708137290Z       AddItemAsync called with userId=c7cfd5d0-f989-11f1-86e1-a678f3e40497, productId=66VCHSJNUP, quantity=1
+2026-12-16T19:49:23.718563158Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:23.718637692Z       GetCartAsync called with userId=c7cfd5d0-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:49:32.214407568Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:49:32.214487065Z       AddItemAsync called with userId=bd41db55-d6ea-45c5-95ce-c279e79e6633, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:49:32.238197264Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:32.238289231Z       GetCartAsync called with userId=bd41db55-d6ea-45c5-95ce-c279e79e6633
+2026-12-16T19:49:32.327774781Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:32.327865518Z       GetCartAsync called with userId=bd41db55-d6ea-45c5-95ce-c279e79e6633
+2026-12-16T19:49:33.991824064Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:49:33.991889389Z       AddItemAsync called with userId=ce38e25e-f989-11f1-86e1-a678f3e40497, productId=HQTGWGPNH4, quantity=5
+2026-12-16T19:49:34.037513683Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:34.037561715Z       GetCartAsync called with userId=ce38e25e-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:49:38.602523930Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:38.602579376Z       GetCartAsync called with userId=0618c248-ed13-4400-890b-a9ad43261115
+2026-12-16T19:49:38.602590003Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:38.602596639Z       GetCartAsync called with userId=0618c248-ed13-4400-890b-a9ad43261115
+2026-12-16T19:49:38.773159233Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:38.773220134Z       GetCartAsync called with userId=0618c248-ed13-4400-890b-a9ad43261115
+2026-12-16T19:49:42.295001793Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:42.295066119Z       GetCartAsync called with userId=b7456f18-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:49:44.537490672Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:44.537543782Z       GetCartAsync called with userId=f5e76b25-3bf9-4983-9652-a04fc208d61b
+2026-12-16T19:49:44.596474732Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:44.596533281Z       GetCartAsync called with userId=f5e76b25-3bf9-4983-9652-a04fc208d61b
+2026-12-16T19:49:44.773574337Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:44.773628285Z       GetCartAsync called with userId=f5e76b25-3bf9-4983-9652-a04fc208d61b
+2026-12-16T19:49:50.043266743Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:50.043481009Z       GetCartAsync called with userId=992b0a1b-07cc-4017-b715-60dfe919ff16
+2026-12-16T19:49:50.067973577Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:50.068035971Z       GetCartAsync called with userId=992b0a1b-07cc-4017-b715-60dfe919ff16
+2026-12-16T19:49:56.854256832Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:56.854308941Z       GetCartAsync called with userId=bee708d0-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:49:59.351273185Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:49:59.351325348Z       AddItemAsync called with userId=d7498088-f989-11f1-86e1-a678f3e40497, productId=2ZYFJ3GM2N, quantity=5
+2026-12-16T19:49:59.365816219Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:49:59.365859990Z       GetCartAsync called with userId=d7498088-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:50:00.984154521Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:50:00.984207038Z       AddItemAsync called with userId=d857b5b2-f989-11f1-86e1-a678f3e40497, productId=LS4PSXUNUM, quantity=10
+2026-12-16T19:50:00.998089087Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:00.998142494Z       GetCartAsync called with userId=d857b5b2-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:50:05.196491545Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:50:05.196585841Z       AddItemAsync called with userId=dac87e4e-f989-11f1-86e1-a678f3e40497, productId=HQTGWGPNH4, quantity=1
+2026-12-16T19:50:05.217287958Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:05.217344369Z       GetCartAsync called with userId=dac87e4e-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:50:07.355061381Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:07.355120471Z       GetCartAsync called with userId=66aa1c2b-71d5-427d-9cc4-79bbc65fb1ec
+2026-12-16T19:50:07.404318903Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:07.404465394Z       GetCartAsync called with userId=66aa1c2b-71d5-427d-9cc4-79bbc65fb1ec
+2026-12-16T19:50:09.098066281Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:50:09.098114214Z       AddItemAsync called with userId=d7498088-f989-11f1-86e1-a678f3e40497, productId=66VCHSJNUP, quantity=4
+2026-12-16T19:50:09.118618975Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:09.118703814Z       GetCartAsync called with userId=d7498088-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:50:09.207315485Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:50:09.207376738Z       AddItemAsync called with userId=d7498088-f989-11f1-86e1-a678f3e40497, productId=6E92ZMYYFZ, quantity=3
+2026-12-16T19:50:09.222137361Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:09.222196183Z       GetCartAsync called with userId=d7498088-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:50:14.474041754Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:50:14.474135854Z       AddItemAsync called with userId=66aa1c2b-71d5-427d-9cc4-79bbc65fb1ec, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:50:14.497758612Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:14.497806134Z       GetCartAsync called with userId=66aa1c2b-71d5-427d-9cc4-79bbc65fb1ec
+2026-12-16T19:50:14.549416399Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:14.549465658Z       GetCartAsync called with userId=66aa1c2b-71d5-427d-9cc4-79bbc65fb1ec
+2026-12-16T19:50:21.564996428Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:21.565116737Z       GetCartAsync called with userId=2b61cc2e-631e-4b79-94cb-71e0af7c3348
+2026-12-16T19:50:21.632856600Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:21.632908222Z       GetCartAsync called with userId=2b61cc2e-631e-4b79-94cb-71e0af7c3348
+2026-12-16T19:50:22.046989322Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:22.047045137Z       GetCartAsync called with userId=2b61cc2e-631e-4b79-94cb-71e0af7c3348
+2026-12-16T19:50:25.866040687Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:25.866100636Z       GetCartAsync called with userId=
+2026-12-16T19:50:26.031787606Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:50:26.031842554Z       AddItemAsync called with userId=ef115010-f989-11f1-86e1-a678f3e40497, productId=66VCHSJNUP, quantity=3
+2026-12-16T19:50:26.056225185Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:26.056275635Z       GetCartAsync called with userId=ef115010-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:50:26.891484026Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:50:26.891537066Z       AddItemAsync called with userId=ef115010-f989-11f1-86e1-a678f3e40497, productId=L9ECAV7KIM, quantity=5
+2026-12-16T19:50:26.912457217Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:26.912511851Z       GetCartAsync called with userId=ef115010-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:50:26.992511672Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:26.992574558Z       GetCartAsync called with userId=
+2026-12-16T19:50:27.261887808Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:50:27.261937292Z       AddItemAsync called with userId=ef115010-f989-11f1-86e1-a678f3e40497, productId=1YMWWN1N4O, quantity=5
+2026-12-16T19:50:27.289628560Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:27.289702275Z       GetCartAsync called with userId=ef115010-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:50:27.643844244Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:27.643902261Z       GetCartAsync called with userId=ae0dda54-bebb-4b1b-bbc6-91bec0b5b9fa
+2026-12-16T19:50:27.679838153Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:27.679916321Z       GetCartAsync called with userId=ae0dda54-bebb-4b1b-bbc6-91bec0b5b9fa
+2026-12-16T19:50:27.872400594Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:27.872454355Z       GetCartAsync called with userId=ae0dda54-bebb-4b1b-bbc6-91bec0b5b9fa
+2026-12-16T19:50:29.563722178Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:29.563802108Z       GetCartAsync called with userId=
+2026-12-16T19:50:33.505560328Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:33.505623726Z       GetCartAsync called with userId=3635adba-fc0b-4e93-8ae3-19d39456e6b0
+2026-12-16T19:50:33.546626912Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:33.546742697Z       GetCartAsync called with userId=3635adba-fc0b-4e93-8ae3-19d39456e6b0
+2026-12-16T19:50:33.584197993Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:33.584249552Z       GetCartAsync called with userId=d7498088-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:50:33.660397902Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:33.660516124Z       GetCartAsync called with userId=3635adba-fc0b-4e93-8ae3-19d39456e6b0
+2026-12-16T19:50:35.289574413Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:35.289621756Z       GetCartAsync called with userId=d857b5b2-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:50:39.902396479Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:39.902454966Z       GetCartAsync called with userId=76c6efb2-ff1c-423d-9deb-594e85246c49
+2026-12-16T19:50:39.951697795Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:39.951744517Z       GetCartAsync called with userId=76c6efb2-ff1c-423d-9deb-594e85246c49
+2026-12-16T19:50:52.684119759Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:50:52.684176506Z       AddItemAsync called with userId=76c6efb2-ff1c-423d-9deb-594e85246c49, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:50:52.704739632Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:52.704829510Z       GetCartAsync called with userId=76c6efb2-ff1c-423d-9deb-594e85246c49
+2026-12-16T19:50:52.847751401Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:52.848091031Z       GetCartAsync called with userId=76c6efb2-ff1c-423d-9deb-594e85246c49
+2026-12-16T19:50:58.483721506Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:58.483778378Z       GetCartAsync called with userId=5d887954-1bbd-4a25-91b0-5cf48b92894d
+2026-12-16T19:50:58.568854278Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:50:58.568900994Z       GetCartAsync called with userId=5d887954-1bbd-4a25-91b0-5cf48b92894d
+2026-12-16T19:51:03.316901683Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:03.316975062Z       AddItemAsync called with userId=5d887954-1bbd-4a25-91b0-5cf48b92894d, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:51:03.344632824Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:03.344687627Z       GetCartAsync called with userId=5d887954-1bbd-4a25-91b0-5cf48b92894d
+2026-12-16T19:51:03.460834831Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:03.460913267Z       GetCartAsync called with userId=5d887954-1bbd-4a25-91b0-5cf48b92894d
+2026-12-16T19:51:08.665907722Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:08.666009154Z       GetCartAsync called with userId=7391a9b5-63c3-4509-a3fc-51af37070a40
+2026-12-16T19:51:08.687668793Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:08.687823605Z       GetCartAsync called with userId=7391a9b5-63c3-4509-a3fc-51af37070a40
+2026-12-16T19:51:14.460184412Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:14.460274966Z       GetCartAsync called with userId=ef115010-f989-11f1-86e1-a678f3e40497
+2026-12-16T19:51:19.726993145Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:19.727046617Z       AddItemAsync called with userId=0c6dc7d8-f98a-11f1-86e1-a678f3e40497, productId=L9ECAV7KIM, quantity=3
+2026-12-16T19:51:19.752660359Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:19.752716197Z       GetCartAsync called with userId=0c6dc7d8-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:51:19.928570001Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:19.928648085Z       GetCartAsync called with userId=
+2026-12-16T19:51:25.473132385Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:25.473186205Z       AddItemAsync called with userId=0c6dc7d8-f98a-11f1-86e1-a678f3e40497, productId=L9ECAV7KIM, quantity=5
+2026-12-16T19:51:25.489000984Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:25.489137565Z       GetCartAsync called with userId=0c6dc7d8-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:51:25.905009790Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:25.905063470Z       AddItemAsync called with userId=7391a9b5-63c3-4509-a3fc-51af37070a40, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:51:25.922116883Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:25.922166035Z       GetCartAsync called with userId=7391a9b5-63c3-4509-a3fc-51af37070a40
+2026-12-16T19:51:25.983842454Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:25.983891949Z       GetCartAsync called with userId=7391a9b5-63c3-4509-a3fc-51af37070a40
+2026-12-16T19:51:32.188159457Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:32.188304138Z       GetCartAsync called with userId=13cd45c0-54f9-4f71-a95d-99d1a22af466
+2026-12-16T19:51:32.293570546Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:32.293660661Z       GetCartAsync called with userId=13cd45c0-54f9-4f71-a95d-99d1a22af466
+2026-12-16T19:51:32.648855639Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:32.648906460Z       GetCartAsync called with userId=13cd45c0-54f9-4f71-a95d-99d1a22af466
+2026-12-16T19:51:34.973603414Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:34.973664863Z       AddItemAsync called with userId=15957d10-f98a-11f1-86e1-a678f3e40497, productId=LS4PSXUNUM, quantity=5
+2026-12-16T19:51:34.992499749Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:34.992549478Z       GetCartAsync called with userId=15957d10-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:51:37.867998665Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:37.868078216Z       AddItemAsync called with userId=183bea7c-f98a-11f1-86e1-a678f3e40497, productId=LS4PSXUNUM, quantity=3
+2026-12-16T19:51:37.887261878Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:37.887314945Z       GetCartAsync called with userId=183bea7c-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:51:37.891709128Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:37.891774271Z       GetCartAsync called with userId=36707588-0c74-461b-9572-9edab90f96b5
+2026-12-16T19:51:37.969075724Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:37.969127456Z       GetCartAsync called with userId=36707588-0c74-461b-9572-9edab90f96b5
+2026-12-16T19:51:38.276805220Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:38.276860706Z       GetCartAsync called with userId=36707588-0c74-461b-9572-9edab90f96b5
+2026-12-16T19:51:43.752183485Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:43.752467299Z       GetCartAsync called with userId=68f930fd-09b8-4c5b-8afd-8e325591576e
+2026-12-16T19:51:43.833749800Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:43.834155059Z       GetCartAsync called with userId=68f930fd-09b8-4c5b-8afd-8e325591576e
+2026-12-16T19:51:47.771578200Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:47.771643089Z       AddItemAsync called with userId=1c895808-f98a-11f1-86e1-a678f3e40497, productId=0PUK6V6EV0, quantity=3
+2026-12-16T19:51:47.807151275Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:47.807363482Z       GetCartAsync called with userId=1c895808-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:51:48.631077179Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:48.631129070Z       AddItemAsync called with userId=2145c908-f98a-11f1-86e1-a678f3e40497, productId=0PUK6V6EV0, quantity=2
+2026-12-16T19:51:48.647060847Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:48.647112547Z       GetCartAsync called with userId=2145c908-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:51:48.738070906Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:48.738123374Z       AddItemAsync called with userId=2145c908-f98a-11f1-86e1-a678f3e40497, productId=LS4PSXUNUM, quantity=2
+2026-12-16T19:51:48.754640602Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:48.754762773Z       GetCartAsync called with userId=2145c908-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:51:48.838160547Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:48.838211885Z       AddItemAsync called with userId=2145c908-f98a-11f1-86e1-a678f3e40497, productId=6E92ZMYYFZ, quantity=1
+2026-12-16T19:51:48.851763041Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:48.851815523Z       GetCartAsync called with userId=2145c908-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:51:48.914050868Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:48.914125424Z       AddItemAsync called with userId=2145c908-f98a-11f1-86e1-a678f3e40497, productId=66VCHSJNUP, quantity=4
+2026-12-16T19:51:48.928743675Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:48.928796057Z       GetCartAsync called with userId=2145c908-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:51:49.722150668Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:49.722271020Z       AddItemAsync called with userId=68f930fd-09b8-4c5b-8afd-8e325591576e, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:51:49.736355118Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:49.736439081Z       GetCartAsync called with userId=68f930fd-09b8-4c5b-8afd-8e325591576e
+2026-12-16T19:51:49.850499215Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:49.851327826Z       GetCartAsync called with userId=68f930fd-09b8-4c5b-8afd-8e325591576e
+2026-12-16T19:51:54.959383027Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:54.959441017Z       GetCartAsync called with userId=cccd7744-1fe2-40a8-9c04-9050bafa497e
+2026-12-16T19:51:54.987063629Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:54.987102622Z       GetCartAsync called with userId=cccd7744-1fe2-40a8-9c04-9050bafa497e
+2026-12-16T19:51:59.020284939Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:59.020361157Z       AddItemAsync called with userId=26b66fa0-f98a-11f1-86e1-a678f3e40497, productId=L9ECAV7KIM, quantity=10
+2026-12-16T19:51:59.049345583Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:59.049397775Z       GetCartAsync called with userId=26b66fa0-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:51:59.482601876Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:51:59.485114988Z       AddItemAsync called with userId=cccd7744-1fe2-40a8-9c04-9050bafa497e, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:51:59.515137431Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:59.515187168Z       GetCartAsync called with userId=cccd7744-1fe2-40a8-9c04-9050bafa497e
+2026-12-16T19:51:59.636767535Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:51:59.636824515Z       GetCartAsync called with userId=cccd7744-1fe2-40a8-9c04-9050bafa497e
+2026-12-16T19:52:03.502809693Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:03.502861777Z       GetCartAsync called with userId=0c6dc7d8-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:52:05.181945174Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:05.181999125Z       GetCartAsync called with userId=886d1bb6-2198-4981-8d67-483b51a9c556
+2026-12-16T19:52:05.220971669Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:05.221017530Z       GetCartAsync called with userId=886d1bb6-2198-4981-8d67-483b51a9c556
+2026-12-16T19:52:09.508385338Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:09.508462647Z       GetCartAsync called with userId=2145c908-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:52:11.934468515Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:11.934521905Z       GetCartAsync called with userId=183bea7c-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:52:15.879755407Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:52:15.879797254Z       AddItemAsync called with userId=886d1bb6-2198-4981-8d67-483b51a9c556, productId=2ZYFJ3GM2N, quantity=1
+2026-12-16T19:52:15.900735663Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:15.900787708Z       GetCartAsync called with userId=886d1bb6-2198-4981-8d67-483b51a9c556
+2026-12-16T19:52:15.962092291Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:15.962145295Z       GetCartAsync called with userId=886d1bb6-2198-4981-8d67-483b51a9c556
+2026-12-16T19:52:21.160872407Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:21.160930112Z       GetCartAsync called with userId=b2e75916-d47e-4915-be2b-107daae4e9a1
+2026-12-16T19:52:21.169000530Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:21.169048787Z       GetCartAsync called with userId=b2e75916-d47e-4915-be2b-107daae4e9a1
+2026-12-16T19:52:21.343731050Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:21.343776816Z       GetCartAsync called with userId=b2e75916-d47e-4915-be2b-107daae4e9a1
+2026-12-16T19:52:28.976800936Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:28.976852258Z       GetCartAsync called with userId=c3c87217-531c-4596-9fe1-b95d2034ac1d
+2026-12-16T19:52:29.052610283Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:29.052661468Z       GetCartAsync called with userId=c3c87217-531c-4596-9fe1-b95d2034ac1d
+2026-12-16T19:52:43.863084768Z info: cart.cartstore.ValkeyCartStore[133092716]
+2026-12-16T19:52:43.863140149Z       AddItemAsync called with userId=423029ce-f98a-11f1-86e1-a678f3e40497, productId=6E92ZMYYFZ, quantity=5
+2026-12-16T19:52:43.884506465Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:43.884564295Z       GetCartAsync called with userId=423029ce-f98a-11f1-86e1-a678f3e40497
+2026-12-16T19:52:43.905443052Z info: cart.cartstore.ValkeyCartStore[1662118147]
+2026-12-16T19:52:43.905526825Z       GetCartAsync called with userId=26b66fa0-f98a-11f1-86e1-a678f3e40497

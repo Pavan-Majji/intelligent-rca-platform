@@ -24,7 +24,7 @@ runs/R0001/
   logs/          service logs for the time window                 (Manideep)
 ```
 
-A run is complete only when all of these exist and are non-empty (`RunFolder.is_complete()`).
+A run is complete only when all of these exist and are non-empty (`RunFolder.is_complete()`), and `runs/run_log.csv` records `status=ok` (all 240 campaign runs `R0001`–`R0240` completed `ok`).
 
 ## 3. Fault script (Teja)
 

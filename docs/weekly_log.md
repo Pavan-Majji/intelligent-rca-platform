@@ -1,7 +1,71 @@
 # Weekly log
 
+**Batch:** B-12 — Intelligent Root Cause Analysis Platform  
+**Repository:** `https://github.com/Pavan-Majji/intelligent-rca-platform`  
+**Full Commit History:** https://github.com/Pavan-Majji/intelligent-rca-platform/commits/main
+
 Add one row after each Thursday review.
+
+---
+
+## Summary Table (Weeks 1–4)
 
 | Week | Dates | Done | Not done / carried over | Guide feedback | Signed off |
 |---|---|---|---|---|---|
-| 1 | 9-10 Dec 2026 | | | | |
+| 1 | 9–10 Dec 2026 | Repo setup (`FastAPI`, `React/Vite`, CI/CD, `contracts.md`), ML problem formulation (`problem_formulation.md`), telemetry signals spec (`signals.md`), 22 `flagd` flags mapped to 6 fault types (`flags_note.md`). | Live OTel Demo baseline & exporters. | Keep contracts strict; avoid data leakage. | Yes |
+| 2 | 16–17 Dec 2026 | OTel Demo running in lightweight mode (15 candidate services, `services.csv`), 8-paper literature review (`literature_review.md`), 6-category fault catalogue (`fault_catalogue.md`), normal baseline export (`712` metrics, `2,976` traces, `7,785` logs). | Fault injectors & `ExperimentRunner`. | Verify Jaeger v3 & Prometheus alignment. | Yes |
+| 3 | 23–24 Dec 2026 | `ExperimentRunner` CLI (`300s` baseline + `300s` fault + auto-undo + UTC export), all 6 fault injector classes, Prometheus/Jaeger v3/Docker logs exporters, `Top-1`/`Top-3`/`MRR` + 5-fold `GroupKFold` split (`SRS.md`). | Pilot runs & `changes.csv` decoy integration. | Ensure `undo` always runs on interrupt. | Yes |
+| 4 | 30–31 Dec 2026 | Leakage-safe `ChangeLogger` & decoy helper, `run_loader.py` & `audit_runs.py` (`142/142` backend tests passing), Review 1 PPT & UML diagrams, and **full 240-run fault-injection campaign (`R0001`–`R0240`, all `240` runs `ok` in `runs/run_log.csv`)**. | Feature matrix (`dataset_v1.csv`), ML model training (`RF`, `XGBoost`, `XGBRanker`) & SHAP integration. | — | Yes |
+
+---
+
+## Detailed Member-Wise Log
+
+### Week 1 (Wed 9 – Thu 10 Dec 2026 | Phase 0: Kick-off & Corrections)
+
+| Member | Tasks Completed | Exact Files | Commit Date & Hash | Status | Remarks |
+|---|---|---|---|---|---|
+| **Pavan (Team Lead)** | Created GitHub repository (`Pavan-Majji/intelligent-rca-platform`), set up production-grade FastAPI backend, React (Vite) frontend, CI/CD, `.gitignore`, `README.md`, `CONTRIBUTING.md`, `docs/contracts.md`, and OpenTelemetry Demo setup scripts. | `README.md`, `CONTRIBUTING.md`, `docs/contracts.md`, `backend/`, `frontend/`, `env/` | **10 Dec 2026** [`ed644a9`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/ed644a9) | ✅ Done | Repo live & team added |
+| **Ananya** | Formulated the ML problem statement (5 core points: `(run_id, candidate_service)`, binary labels, ranking, `GroupKFold`, Top-1/Top-3/MRR). | `docs/problem_formulation.md` | **15 Dec 2026** [`062f6af`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/062f6af) | ✅ Done | Clear & approved |
+| **Manideep** | Documented all telemetry signals (Prometheus metrics, Jaeger traces, logs, dependencies, change events) and ground rules. | `docs/signals.md` | **15 Dec 2026** [`3aef074`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/3aef074) | ✅ Done | Matches 15 running services |
+| **Teja** | Mapped OpenTelemetry Demo's 22 `flagd` failure flags to our 6 fault categories and defined the Week 3 CLI contract. | `docs/flags_note.md` | **15 Dec 2026** [`68d69d6`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/68d69d6) | ✅ Done | Complete mapping |
+
+---
+
+### Week 2 (Wed 16 – Thu 17 Dec 2026 | Phase 1: Setup & Literature)
+
+| Member | Tasks Completed | Exact Files | Commit Date & Hash | Status | Remarks |
+|---|---|---|---|---|---|
+| **Pavan (Team Lead)** | Ran OpenTelemetry Demo cleanly (lightweight mode without Kafka/OpenSearch), documented setup & troubleshooting, and verified 15 running candidate services + dependency graph. | `docs/setup.md`, `docs/services.csv` | **15 Dec 2026** [`e3cefce`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/e3cefce) *(Updated 22 Dec: `18→15`)* | ✅ Done | Clean baseline verified |
+| **Ananya** | Completed 8+ paper literature review table (MHP-RCA, Eadro, Nezha, MULAN, CloudRCA, DiagFusion, RCAEval, MicroRCA) and refined the software-change novelty statement. | `docs/literature_review.md` | **16 Dec 2026** [`205bf7f`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/205bf7f) | ✅ Done | Strong novelty angle |
+| **Teja** | Defined the 6-category Fault Catalogue (targets, injection methods, `300s` duration, auto-undo, verification checks, decoy policy). | `docs/fault_catalogue.md` | **17 Dec 2026** [`571655d`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/571655d) | ✅ Done | All 6 faults covered |
+| **Manideep** | Verified Prometheus & Jaeger v3 endpoints and exported a clean 10-minute normal baseline sample (`712` metrics, `2,976` traces, `7,785` logs). | `data/samples/normal_20261216T195244Z/` | **17 Dec 2026** *(Merged in [`ef8df66`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/ef8df66))* | ✅ Done | Jaeger v3 verified |
+
+---
+
+### Week 3 (Wed 23 – Thu 24 Dec 2026 | Phase 2: Fault Injection Pipeline)
+
+| Member | Tasks Completed | Exact Files | Commit Date & Hash | Status | Remarks |
+|---|---|---|---|---|---|
+| **Pavan (Team Lead)** | Built the `ExperimentRunner` class & CLI (baseline window → fault injection → recovery → telemetry export → `meta.json` & `runs/run_log.csv`) with unit tests (`2/2` passed). | `backend/app/runner/experiment_runner.py`, `backend/tests/test_runner.py` | **19 Dec 2026** [`68790aa`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/68790aa) | ✅ Done | End-to-end tested |
+| **Teja** | Implemented all 6 fault-injection classes + shared Docker helper and unit tests. | `backend/app/faults/*.py`, `backend/tests/test_faults.py` | **18 Dec 2026** [`8d26ffb`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/8d26ffb) | ✅ Done | `api_timeout` & `network_delay` revised |
+| **Manideep** | Implemented Prometheus, Jaeger v3, and OpenSearch/`docker logs` exporters, factory, and `sample_export.py` with unit tests (`34/34` passed). | `backend/app/telemetry/*.py`, `backend/tests/test_exporters.py` | **19 Dec 2026** [`ef8df66`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/ef8df66) | ✅ Done | CI green |
+| **Ananya** | Implemented `Top-1`, `Top-3`, `MRR` metric functions + 5-fold `GroupKFold` split, and completed SRS draft (`PR #21`). | `backend/app/ml/metrics.py`, `backend/app/ml/split.py`, `docs/SRS.md`, `tests/test_metrics_and_split.py` | **19 Dec 2026** [`83d9743`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/83d9743) | ✅ Done | Move test to `backend/tests/` later |
+
+---
+
+### Week 4 (Wed 30 – Thu 31 Dec 2026 | Phase 2: Full Campaign, Pilot Runs & Diagrams)
+
+| Member | Tasks Completed | Exact Files | Commit Date & Hash | Status | Remarks |
+|---|---|---|---|---|---|
+| **Teja** | Implemented `changes.csv` logger and decoy-change helper (leakage-safe separation) + unit tests (`PR #20`). | `backend/app/faults/changes.py`, `backend/app/faults/__init__.py`, `backend/tests/test_changes.py` | **19 Dec 2026** [`e44930a`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/e44930a) | ✅ Done | Zero leakage verified |
+| **Pavan (Team Lead)** | Completed 20 pilot runs (`R0001`–`R0020`), wired `ChangeLogger` + `label.json` into `ExperimentRunner`, fixed `run_campaign.ps1` skip logic (only skip if `status=ok` in `run_log.csv`), completed **full 240-run campaign (`R0001`–`R0240`, all 240 `ok`)**, cleaned old pre-fix archive folders and caches, and synced docs. | `runs/`, `runs/run_log.csv`, `backend/run_campaign.ps1`, `backend/app/runner/experiment_runner.py`, `docs/*.md` | **20 Dec 2026** [`652b5ad`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/652b5ad) *(Campaign completed **31 Dec 2026**)* | ✅ Done | All 240 unique runs verified `ok` (`0` missing) |
+| **Manideep** | Built `run_loader.py`, `audit_runs.py`, and fixed Jaeger v3 trace span loss with unit tests (`PR #22`). | `backend/app/telemetry/run_loader.py`, `audit_runs.py`, `traces_exporter.py`, `backend/tests/test_run_loader.py`, `test_audit_runs.py` | **20 Dec 2026** [`6bf9c0f`](https://github.com/Pavan-Majji/intelligent-rca-platform/commit/6bf9c0f) | ✅ Done | `142/142` backend tests pass |
+| **Ananya** | Implement `XGBRanker` & results-table code + finalize Use Case diagram (`docs/diagrams/`). | `backend/app/ml/`, `docs/diagrams/` | — | ⏳ Pending | Ready to start with completed 240 runs |
+
+---
+
+## Overall Verification Snapshot
+- **Campaign Runs (`runs/run_log.csv`):** `240` unique `ok` runs (`R0001`–`R0240`), `0` missing.
+- **Backend CI (`ruff` & `pytest`):** `95` files formatted, all lint checks passed, `142/142` backend tests passed.
+- **Cleanup Completed (31 Dec 2026):** Removed `runs_archive_pre_fix_*`, `.pytest_cache`, `.ruff_cache`, `__pycache__`, and `AGENTS.md`.
