@@ -1,5 +1,7 @@
 """Week 5 ML training, 5-fold GroupKFold evaluation, ablation, and SHAP script."""
+
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
@@ -7,18 +9,20 @@ from sklearn.model_selection import GroupKFold
 
 try:
     from xgboost import XGBClassifier, XGBRanker
+
     HAS_XGB = True
 except ImportError:
     HAS_XGB = False
 
 try:
-    import shap
     HAS_SHAP = True
 except ImportError:
     HAS_SHAP = False
 
 
-def compute_ranking_metrics(eval_df: pd.DataFrame, score_col: str = "score") -> tuple[float, float, float]:
+def compute_ranking_metrics(
+    eval_df: pd.DataFrame, score_col: str = "score"
+) -> tuple[float, float, float]:
     top1, top3, mrr = [], [], []
     for _, grp in eval_df.groupby("run_id"):
         grp = grp.sort_values(score_col, ascending=False).reset_index(drop=True)
@@ -55,56 +59,99 @@ def main() -> None:
     results = []
 
     for fs_name, cols in feature_sets.items():
-        X = df[cols].values
+        x_mat = df[cols].values
 
         rf_oof = np.zeros(len(df))
-        for tr_idx, va_idx in gkf.split(X, y, groups):
+        for tr_idx, va_idx in gkf.split(x_mat, y, groups):
             rf = RandomForestClassifier(
                 n_estimators=200, random_state=42, class_weight="balanced", n_jobs=-1
             )
-            rf.fit(X[tr_idx], y[tr_idx])
-            rf_oof[va_idx] = rf.predict_proba(X[va_idx])[:, 1]
+            rf.fit(x_mat[tr_idx], y[tr_idx])
+            rf_oof[va_idx] = rf.predict_proba(x_mat[va_idx])[:, 1]
         t1, t3, mrr = compute_ranking_metrics(df.assign(score=rf_oof))
-        results.append({"features": fs_name, "model": "RandomForest", "n_features": len(cols), "Top-1": t1, "Top-3": t3, "MRR": mrr})
+        results.append(
+            {
+                "features": fs_name,
+                "model": "RandomForest",
+                "n_features": len(cols),
+                "Top-1": t1,
+                "Top-3": t3,
+                "MRR": mrr,
+            }
+        )
 
         if HAS_XGB:
             xgb_oof = np.zeros(len(df))
-            for tr_idx, va_idx in gkf.split(X, y, groups):
+            for tr_idx, va_idx in gkf.split(x_mat, y, groups):
                 pos = y[tr_idx].sum()
                 spw = (len(tr_idx) - pos) / max(pos, 1)
                 clf = XGBClassifier(
-                    n_estimators=200, max_depth=4, learning_rate=0.05,
-                    scale_pos_weight=spw, random_state=42, eval_metric="logloss", verbosity=0,
+                    n_estimators=200,
+                    max_depth=4,
+                    learning_rate=0.05,
+                    scale_pos_weight=spw,
+                    random_state=42,
+                    eval_metric="logloss",
+                    verbosity=0,
                 )
-                clf.fit(X[tr_idx], y[tr_idx])
-                xgb_oof[va_idx] = clf.predict_proba(X[va_idx])[:, 1]
+                clf.fit(x_mat[tr_idx], y[tr_idx])
+                xgb_oof[va_idx] = clf.predict_proba(x_mat[va_idx])[:, 1]
             t1, t3, mrr = compute_ranking_metrics(df.assign(score=xgb_oof))
-            results.append({"features": fs_name, "model": "XGBoost", "n_features": len(cols), "Top-1": t1, "Top-3": t3, "MRR": mrr})
+            results.append(
+                {
+                    "features": fs_name,
+                    "model": "XGBoost",
+                    "n_features": len(cols),
+                    "Top-1": t1,
+                    "Top-3": t3,
+                    "MRR": mrr,
+                }
+            )
 
             rank_oof = np.zeros(len(df))
-            for tr_idx, va_idx in gkf.split(X, y, groups):
+            for tr_idx, va_idx in gkf.split(x_mat, y, groups):
                 tr_df = df.iloc[tr_idx].sort_values("run_id")
                 tr_groups = tr_df.groupby("run_id", sort=False).size().tolist()
                 ranker = XGBRanker(
-                    n_estimators=200, max_depth=4, learning_rate=0.05,
-                    objective="rank:pairwise", random_state=42, verbosity=0,
+                    n_estimators=200,
+                    max_depth=4,
+                    learning_rate=0.05,
+                    objective="rank:pairwise",
+                    random_state=42,
+                    verbosity=0,
                 )
                 ranker.fit(tr_df[cols].values, tr_df["label"].values, group=tr_groups)
-                rank_oof[va_idx] = ranker.predict(X[va_idx])
+                rank_oof[va_idx] = ranker.predict(x_mat[va_idx])
             t1, t3, mrr = compute_ranking_metrics(df.assign(score=rank_oof))
-            results.append({"features": fs_name, "model": "XGBRanker", "n_features": len(cols), "Top-1": t1, "Top-3": t3, "MRR": mrr})
+            results.append(
+                {
+                    "features": fs_name,
+                    "model": "XGBRanker",
+                    "n_features": len(cols),
+                    "Top-1": t1,
+                    "Top-3": t3,
+                    "MRR": mrr,
+                }
+            )
 
     res_df = pd.DataFrame(results)
     print(res_df.to_string(index=False, float_format=lambda x: f"{x:.4f}"))
 
-    rf_full = RandomForestClassifier(n_estimators=200, random_state=42, class_weight="balanced", n_jobs=-1)
+    rf_full = RandomForestClassifier(
+        n_estimators=200, random_state=42, class_weight="balanced", n_jobs=-1
+    )
     rf_full.fit(df[all_features].values, y)
-    imp = pd.Series(rf_full.feature_importances_, index=all_features).sort_values(ascending=False).head(15)
+    imp = (
+        pd.Series(rf_full.feature_importances_, index=all_features)
+        .sort_values(ascending=False)
+        .head(15)
+    )
 
     out_lines = [
         "# Week 5 ML Evaluation & Ablation Results",
         "",
-        f"- Dataset: `data/dataset_v1.csv` ({len(df)} rows, {df['run_id'].nunique()} runs, {len(all_features)} features)",
+        f"- Dataset: `data/dataset_v1.csv` ({len(df)} rows, "
+        f"{df['run_id'].nunique()} runs, {len(all_features)} features)",
         "- Split: 5-fold `GroupKFold` grouped by `run_id`",
         f"- XGBoost available: `{HAS_XGB}` | SHAP available: `{HAS_SHAP}`",
         "",
@@ -115,10 +162,17 @@ def main() -> None:
     ]
     for _, row in res_df.iterrows():
         out_lines.append(
-            f"| `{row['features']}` | {row['model']} | {int(row['n_features'])} | {row['Top-1']:.4f} | {row['Top-3']:.4f} | {row['MRR']:.4f} |"
+            f"| `{row['features']}` | {row['model']} | {int(row['n_features'])} | "
+            f"{row['Top-1']:.4f} | {row['Top-3']:.4f} | {row['MRR']:.4f} |"
         )
 
-    out_lines += ["", "## Top 15 Important Features (RandomForest)", "", "| Feature | Importance |", "|---|---:|"]
+    out_lines += [
+        "",
+        "## Top 15 Important Features (RandomForest)",
+        "",
+        "| Feature | Importance |",
+        "|---|---:|",
+    ]
     for feat, val in imp.items():
         out_lines.append(f"| `{feat}` | {val:.4f} |")
 
