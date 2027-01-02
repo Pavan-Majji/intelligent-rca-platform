@@ -67,6 +67,9 @@ def main() -> None:
     y = df["label"].values
     results = []
 
+    no_change_mask = df.groupby("run_id")["c_n_total"].transform("sum") == 0
+    no_change_results: list[dict[str, object]] = []
+
     for fs_name, cols in feature_sets.items():
         x_mat = df[cols].values
 
@@ -88,6 +91,13 @@ def main() -> None:
                 "MRR": mrr,
             }
         )
+        if fs_name == "all" and no_change_mask.any():
+            nt1, nt3, nmrr = compute_ranking_metrics(
+                df[no_change_mask].assign(score=rf_oof[no_change_mask])
+            )
+            no_change_results.append(
+                {"model": "RandomForest", "Top-1": nt1, "Top-3": nt3, "MRR": nmrr}
+            )
 
         if HAS_XGB:
             xgb_oof = np.zeros(len(df))
@@ -116,6 +126,13 @@ def main() -> None:
                     "MRR": mrr,
                 }
             )
+            if fs_name == "all" and no_change_mask.any():
+                nt1, nt3, nmrr = compute_ranking_metrics(
+                    df[no_change_mask].assign(score=xgb_oof[no_change_mask])
+                )
+                no_change_results.append(
+                    {"model": "XGBoost", "Top-1": nt1, "Top-3": nt3, "MRR": nmrr}
+                )
 
             rank_oof = np.zeros(len(df))
             for tr_idx, va_idx in gkf.split(x_mat, y, groups):
@@ -142,6 +159,13 @@ def main() -> None:
                     "MRR": mrr,
                 }
             )
+            if fs_name == "all" and no_change_mask.any():
+                nt1, nt3, nmrr = compute_ranking_metrics(
+                    df[no_change_mask].assign(score=rank_oof[no_change_mask])
+                )
+                no_change_results.append(
+                    {"model": "XGBRanker", "Top-1": nt1, "Top-3": nt3, "MRR": nmrr}
+                )
 
     res_df = pd.DataFrame(results)
     print(res_df.to_string(index=False, float_format=lambda x: f"{x:.4f}"))
@@ -174,6 +198,20 @@ def main() -> None:
             f"| `{row['features']}` | {row['model']} | {int(row['n_features'])} | "
             f"{row['Top-1']:.4f} | {row['Top-3']:.4f} | {row['MRR']:.4f} |"
         )
+
+    if no_change_results:
+        n_no_change_runs = int(df.loc[no_change_mask, "run_id"].nunique())
+        out_lines += [
+            "",
+            f"## No-Change Runs Only ({n_no_change_runs} runs, `all` features)",
+            "",
+            "| Model | Top-1 | Top-3 | MRR |",
+            "|---|---:|---:|---:|",
+        ]
+        for row in no_change_results:
+            out_lines.append(
+                f"| {row['model']} | {row['Top-1']:.4f} | {row['Top-3']:.4f} | {row['MRR']:.4f} |"
+            )
 
     out_lines += [
         "",
