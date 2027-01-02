@@ -15,8 +15,11 @@ except ImportError:
     HAS_XGB = False
 
 try:
+    import shap
+
     HAS_SHAP = True
 except ImportError:
+    shap = None
     HAS_SHAP = False
 
 
@@ -25,7 +28,9 @@ def compute_ranking_metrics(
 ) -> tuple[float, float, float]:
     top1, top3, mrr = [], [], []
     for _, grp in eval_df.groupby("run_id"):
-        grp = grp.sort_values(score_col, ascending=False).reset_index(drop=True)
+        grp = grp.sort_values(
+            [score_col, "candidate_service"], ascending=[False, True]
+        ).reset_index(drop=True)
         pos_idx = grp.index[grp["label"] == 1].tolist()
         if not pos_idx:
             continue
@@ -36,22 +41,26 @@ def compute_ranking_metrics(
     return float(np.mean(top1)), float(np.mean(top3)), float(np.mean(mrr))
 
 
+def build_feature_sets(all_features: list[str]) -> dict[str, list[str]]:
+    changes_cols = [c for c in all_features if c.startswith("c_") or c.startswith("rel_c_")]
+    dep_cols = [c for c in all_features if c.startswith("dep_")]
+    trace_cols = [c for c in all_features if c.startswith("t_") or c.startswith("rel_t_")]
+    return {
+        "all": all_features,
+        "without_changes": [c for c in all_features if c not in changes_cols],
+        "without_dependency": [c for c in all_features if c not in dep_cols],
+        # Removing traces also removes their derived dependency features (per audit).
+        "without_traces": [c for c in all_features if c not in trace_cols and c not in dep_cols],
+    }
+
+
 def main() -> None:
     data_path = Path("data/dataset_v1.csv")
     df = pd.read_csv(data_path)
 
     meta_cols = ["run_id", "candidate_service", "label", "fault_type"]
     all_features = [c for c in df.columns if c not in meta_cols]
-    changes_cols = [c for c in all_features if c.startswith("c_") or c.startswith("rel_c_")]
-    dep_cols = [c for c in all_features if c.startswith("dep_")]
-    trace_cols = [c for c in all_features if c.startswith("t_") or c.startswith("rel_t_")]
-
-    feature_sets = {
-        "all": all_features,
-        "without_changes": [c for c in all_features if c not in changes_cols],
-        "without_dependency": [c for c in all_features if c not in dep_cols],
-        "without_traces": [c for c in all_features if c not in trace_cols],
-    }
+    feature_sets = build_feature_sets(all_features)
 
     gkf = GroupKFold(n_splits=5)
     groups = df["run_id"]
