@@ -176,6 +176,39 @@ def main() -> None:
     for feat, val in imp.items():
         out_lines.append(f"| `{feat}` | {val:.4f} |")
 
+    if HAS_SHAP:
+        try:
+            import shap
+
+            sample_n = min(500, len(df))
+            x_sample = df[all_features].sample(n=sample_n, random_state=42)
+            explainer = shap.TreeExplainer(rf_full)
+            shap_vals = explainer.shap_values(x_sample)
+            if isinstance(shap_vals, list):
+                sv = shap_vals[1] if len(shap_vals) > 1 else shap_vals[0]
+            elif getattr(shap_vals, "ndim", 0) == 3:
+                sv = shap_vals[:, :, 1]
+            else:
+                sv = shap_vals
+            mean_abs = np.abs(sv).mean(axis=0)
+            shap_imp = pd.Series(mean_abs, index=all_features).sort_values(ascending=False).head(15)
+            out_lines += [
+                "",
+                "## Top 15 SHAP Features (RandomForest, Mean |SHAP|)",
+                "",
+                "| Feature | Mean |SHAP| |",
+                "|---|---:|",
+            ]
+            for feat, val in shap_imp.items():
+                out_lines.append(f"| `{feat}` | {val:.4f} |")
+        except Exception as exc:
+            out_lines += [
+                "",
+                "## SHAP Explainability",
+                "",
+                f"- Skipped due to runtime error: `{exc}`",
+            ]
+
     Path("docs/week5_ml_results.md").write_text("\n".join(out_lines) + "\n", encoding="utf-8")
     print("\nSaved docs/week5_ml_results.md")
 
